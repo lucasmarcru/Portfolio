@@ -38,7 +38,8 @@
     
     /* Fonts */
 
-    --fon-h1: 
+    --font-h1:  clamp();
+    --font-h2: ;
 
 }
 
