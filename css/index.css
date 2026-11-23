@@ -3,27 +3,43 @@
 
 :root {
 
-    /* Colours */
+    /* Colors */
 
-    --colour-dark: #1B1C1A;
-    --colour-dark: #FFFFFF;
-    --colour-dark: #C9431F;
-    --colour-dark: #595954;
-    --colour-dark: #E4E2DE;
-    --colour-dark: #5F5E5E;
-    --colour-dark: #E1BFB6;
-    --colour-dark: #EAE8E4;
-    --colour-dark: #FFFFFF;
-    --colour-dark: #F0EEEA;
-    --colour-dark: #FFDBD2;
-    --colour-dark: #1B1C1A;
-    --colour-dark: #1B1C1A;
-    --colour-dark: #1B1C1A;
-    --colour-dark: #1B1C1A;
-    --colour-dark: #1B1C1A;
-    --colour-dark: #1B1C1A;
-    --colour-dark: #1B1C1A;
+--color-primary:#C9431F;	    /*Terracota: botones, enlaces, iconos*/
+--color-primary: #891E00;		/*Texto sobre fondos rosados*/
+--color-primary-tint:#FFDBD2;	/*Rosa claro, brillo decorativo*/
+--color-primary-soft:#E1BFB6;   /*Rosa medio, fondos de iconos o chips*/
+--color-bg:#F5F3EF;		    /*Fondo de la página*/
+--color-surface:#F0EEEA;		/*Secciones (Sobre mí, Skills)*/
+--color-border:	#E4E2DE;		/*Divisores y tarjetas*/
+--color-text:#1B1C1A;		/*Texto principal*/
+--color-text-muted:	#595954;	/*Texto secundario*/
+--color-white:#FFFFFF;		/*Blanco de tarjetas y texto sobre primary*/
+--color-success:#059669;		/*Verde, Un indicador de "disponible"*/
 
+/* Sizes */
 
+    --size-xxs: .25rem;   /* 4px  */
+    --size-xs: .5rem;     /* 8px  */
+    --size-sm: 1rem;      /* 16px */
+    --size-md: 1.5rem;    /* 24px */
+    --size-lg: 2rem;      /* 32px */
+    --size-xl: 4rem;      /* 64px */
+    --size-xxl: 6rem;     /* 96px */
+
+    --size-block: ;       /* ancho del contenido */
+    --size-canvas: ;      /* ancho máximo de la web */
+
+/* Radius */
+
+    --radius-small: .5rem;    /* 8px  */
+    --radius-medium: .75rem;  /* 12px */
+    --radius-large: 1.5rem;   /* 24px */
+    
+    /* Fonts */
+
+    --fon-h1: 
 
 }
+
+
