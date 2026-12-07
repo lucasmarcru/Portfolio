@@ -53,11 +53,16 @@
                     <li><i class="ri-checkbox-circle-line"></i> Frontend semántico</li>
                 </ul>
             </div>
-            <picture class="hero__picture">
-                <source srcset="media/" type="image/avif">
-                <source srcset="media/" type="image/webp">
-                <img src="media/" alt="Foto Lucas">
-            </picture>
+            <div class="hero__image">
+                <picture class="hero__picture">
+                    <source srcset="media/foto.avif" type="image/avif">
+                    <source srcset="media/foto.webp" type="image/webp">
+                    <img src="media/foto.jpg" alt="Foto Lucas">
+                </picture>
+                <div class="image__content">
+                    <span class="hero__small">LUCAS · DISEÑADOR WEB</span>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -69,7 +74,7 @@
                 <span class="about__eyebrow">SOBRE MI</span>
                 <h2 class="about__title">Un enfoque centrado en la
                     claridad y el detalle</h2>
-                <p>Estoy formándome en diseño web, WordPress y UX/UI. Me gusta cuidar los detalles:
+                <p class="about__p">Estoy formándome en diseño web, WordPress y UX/UI. Me gusta cuidar los detalles:
                     que una web sea clara, rápida y fácil de usar.</p>
                 <div class="about__cards">
                     <div class="about__card">
@@ -87,11 +92,16 @@
                 </div>
             </div>
 
-            <picture>
-                <source srcset="media/" type="image/avif">
-                <source srcset="media/" type="image/webp">
-                <img src="media/" alt="">
-            </picture>
+            <div class="about__image">
+                <picture class="about__picture">
+                    <source srcset="media/foto.avif" type="image/avif">
+                    <source srcset="media/foto.webp" type="image/webp">
+                    <img src="media/foto.jpg" alt="Proyecto">
+                </picture>
+                <div class="about__image-content">
+                    <span class="about__small">Despliegue digital</span>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -100,16 +110,21 @@
 
     <section class="projects section">
         <div class="projects__block block">
-            <div class="projects__header"><span class="projects__eyebrow">PROYECTOS SELECIONADOS</span>
-                <h2>Trabajos recientes con foco en
-                    impacto</h2>
+            <div class="projects__header">
+                <div class="header__left">
+                    <span class="projects__eyebrow">PROYECTOS SELECIONADOS</span>
+                    <h2>Trabajos recientes con foco en
+                        impacto</h2>
+                </div>
                 <p>Casos de estudio donde la arquitectura visual y la
                     precisión interactiva generan resultados
                     cuantificables.</p>
             </div>
+
             <div class="projects__cards">
                 <div class="projects__card">
-                    <div class="projects-card-top"><span>En desarrollo 2025</span><span>2025</span></div>
+                    <div class="projects-card-top"><span class="eyebrow">En desarrollo 2025</span><span
+                            class="small">2025</span></div>
                     <picture>
                         <source srcset="media/" type="image/avif">
                         <source srcset="media/" type="image/webp">
@@ -121,16 +136,17 @@
                         <p>Rediseño conceptual de la web de una empresa
                             de reparación y mantenimiento de equipos de
                             gimnasio.</p>
-                        <ul>
-                            <li>UX/UI</li>
-                            <li>Web</li>
-                            <li>Rediseño</li>
+                        <ul class="projects__tools">
+                            <li class="project__icon">UX/UI</li>
+                            <li class="project__icon">Web</li>
+                            <li class="project__icon">Rediseño</li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="projects__card">
-                    <div class="projects-card-top"><span>En desarrollo 2025</span><span>2025</span></div>
+                    <div class="projects-card-top"><span class="eyebrow">En desarrollo 2025</span><span
+                            class="small">2025</span></div>
                     <picture>
                         <source srcset="media/" type="image/avif">
                         <source srcset="media/" type="image/webp">
@@ -140,11 +156,11 @@
                         <h3>Web de marca de coches</h3>
                         <p>Web de una marca de coches eléctricos,
                             diseñada con IA.</p>
-                        <ul>
-                            <li>Web</li>
-                            <li>UX/UI</li>
-                            <li>IA</li>
-                        </ul>
+                        <ul class="projects__tools">
+                            <li class="project__icon">Web</li>
+                            <li class="project__icon">UX/UI</li>
+                            <li class="project__icon">IA</li>
+                            </ul>
                     </div>
                 </div>
 
@@ -171,7 +187,7 @@
     <section class="skills section">
         <div class="skills__block block">
             <div class="skills__header">
-                <span class="eyevbrow">HABILIDADES Y HERRAMIENTAS</span>
+                <span class="skills__eyebrow">HABILIDADES Y HERRAMIENTAS</span>
                 <h2>Herramientas y tecnologías</h2>
             </div>
             <ul class="skills__grid">
@@ -261,29 +277,30 @@
                             <li><a href="sobremi.html">Sobre mí</a></li>
                             <li><a href="proyectos.html">Proyectos</a></li>
                             <li><a href="habilidades.html">Habilidades</a></li>
-                            <li><a href="contact.html">Contacto</a></li>
+                            <li><a href="contacto.html">Contacto</a></li>
                         </ul>
                     </div>
 
                     <div class="footer__right-center">
                         <span>CONTACTO DIRECTO</span>
                         <a href="mailto:lucasmarcru12@gmail.com" class="font-label">lucasmarcru12@gmail.com</a>
-                        <p>Disponible para proyectos selectos y
+                        <p class="small">Disponible para proyectos selectos y
                             colaboraciones de diseño de producto.</p>
                     </div>
 
                     <div class="footer__right-right">
+                        <span class="small">REDES</span>
                         <ul class="footer__media">
-                            <li><a href="#"><i class="ri-twitter-x-line"></i></a></li>
-                            <li><a href="#"><i class="ri-linkedin-box-line"></i></a></li>
-                            <li><a href="#"><i class="ri-dribbble-line"></i></a></li>
-                            <li><a href="#"><i class="ri-github-fill"></i></a></li>
+                            <li><a class="footer__icon" href="#"><i class="ri-twitter-x-line"></i></a></li>
+                            <li><a class="footer__icon" href="#"><i class="ri-linkedin-box-line"></i></a></li>
+                            <li><a class="footer__icon" href="#"><i class="ri-dribbble-line"></i></a></li>
+                            <li><a class="footer__icon" href="#"><i class="ri-github-fill"></i></a></li>
                         </ul>
                     </div>
                 </div>
             </div>
-            <span class="small">© 2026 Lucas. Todos los derechos reservados.</span>
-        </div>
+            <span class="footer__small">© 2026 Lucas. Todos los derechos reservados.</span>
+            </div>
     </footer>
 
 
