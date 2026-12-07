@@ -245,6 +245,7 @@ a,
     border-radius: var(--radius-full);
 
     &::before {
+        display: inline-block;
         content: "";
         width: var(--size-xs);
         height: var(--size-xs);
@@ -552,6 +553,7 @@ a,
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
     gap: 100.03px;
+
 }
 
 .ri-chat-4-line {
