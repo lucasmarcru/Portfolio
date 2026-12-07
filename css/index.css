@@ -544,16 +544,38 @@ a,
     gap: var(--size-sm);
 }
 
+.projects__card-last {
+    display: flex;
+    flex-direction: column;
+    padding: var(--size-md);
+    flex: 1 1 100px;
+    background-color: var(--color-border);
+    border-radius: var(--radius-xl);
+    gap: 100.03px;
+}
+
 .ri-chat-4-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background-color: var(--color-primary);
     border-radius: var(--radius-full);
-    color: var(--color-white)
+    color: var(--color-white);
+    height: 48px;
+    width: 48px;
+
 }
 
 .projects__tools {
     display: flex;
     gap: var(--size-xs);
     padding: var(--size-sm) 0 0 0;
+
+}
+
+.btn.btn--dark-email {
+    display: flex;
+    justify-content: space-between;
 }
 
 
