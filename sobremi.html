@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About me</title>
+    <title>Sobre mi</title>
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+
 </head>
 
 <body>
-
 
     <!-- Header -->
 
@@ -18,115 +19,117 @@
         <a href="index.html" class="header__logo">Lucas</a>
 
         <nav>
+
             <ul class="header__nav" id="menu">
                 <li><a href="index.html" class="menu-link">Inicio</a></li>
-                <li><a href="sobremi.html" class="menu-link">Sobre mí</a></li>
+                <li><a href="sobremi.html" class="menu-link--active">Sobre mí</a></li>
                 <li><a href="proyectos.html" class="menu-link">Proyectos</a></li>
                 <li><a href="habilidades.html" class="menu-link">Habilidades</a></li>
             </ul>
             <a href="#menu" class="header__burger" aria-label="Abrir menú"><i class="ri-menu-line"></i></a>
         </nav>
-
         <a href="contacto.html" class="btn btn--dark">Contacto</a>
     </header>
 
     <!-- Hero -->
 
-    <section class="hero">
-        <div class="hero__block block">
-            <div class="hero__content">
-                <span class="hero__eyebrow">SOBRE MI</span>
-                <div class="hero__title">Diseñador web enfocado
-                    en la claridad, la
-                    tipografía y los detalles.</div>
-                <p>Estoy formándome en diseño web, WordPress y experiencia de usuario
-                    (UX/UI). Mi objetivo es crear sitios web funcionales y visualmente
-                    armoniosos que ayuden a pequeñas y medianas empresas a tener una
-                    presencia digital sólida.</p>
-                <p>Concibo el diseño como un equilibrio entre estética y practicidad: sitios
-                    rápidos, intuitivos, con una tipografía cuidada y código semántico bien
-                    estructurado.</p>
-                <span>EN QUÉ ME ENFOCO</span>
-                <div class="hero__cards">
-                    <div class="hero__card">
-                        <h3>Diseño Web &
-                            Maquetación</h3>
-                        <p>Estructuras limpias,
-                            responsivas y
-                            accesibles adaptadas
-                            a cada dispositivo.</p>
-                    </div>
-                    <div class="hero__card">
-                        <h3>Interfaces
-                            UI/UX</h3>
+<main>
+<section class="hero__about">
+    <div class="hero__block block">
 
-                        <p>Flujos intuitivos,
-                            navegación sin
-                            fricción y prototipos
-                            bien definidos.</p>
-                    </div>
-                    <div class="hero__card">
-                        <span>Aprendiendo</span>
-                        <h3>WordPress &
-                            CMS</h3>
-                        <p>Sitios sencillos y
-                            fáciles de actualizar</p>
-                    </div>
-                </div>
-                <a href="proyectos.html" class="btn btn-dark">Ver proyectos</a>
+        <div class="hero__content">
+            <span class="eyebrow eyebrow--primary">SOBRE MÍ</span>
+            <h1 class="hero__title heading-h2">Diseñador web enfocado en la claridad, la tipografía y los detalles.</h1>
+
+            <div class="hero__text">
+                <p class="font-p-lg">Estoy formándome en diseño web, WordPress y experiencia de usuario (UX/UI). Mi objetivo es crear sitios web funcionales y visualmente armoniosos que ayuden a pequeñas y medianas empresas a tener una presencia digital sólida.</p>
+                <p class="font-p-lg">Concibo el diseño como un equilibrio entre estética y practicidad: sitios rápidos, intuitivos, con una tipografía cuidada y código semántico bien estructurado.</p>
             </div>
+
+            <h2 class="hero__label">EN QUÉ ME ENFOCO</h2>
+            <div class="hero__cards">
+                <div class="hero__card">
+                    <div class="hero__card-top">
+                        <span class="hero__icon"><i class="ri-stack-line"></i></span>
+                    </div>
+                    <h3 class="heading-h4">Diseño Web &amp; Maquetación</h3>
+                    <p class="font-p-sm">Estructuras limpias, responsivas y accesibles adaptadas a cada dispositivo.</p>
+                </div>
+                <div class="hero__card">
+                    <div class="hero__card-top">
+                        <span class="hero__icon"><i class="ri-cursor-line"></i></span>
+                    </div>
+                    <h3 class="heading-h4">Interfaces UI/UX</h3>
+                    <p class="font-p-sm">Flujos intuitivos, navegación sin fricción y prototipos bien definidos.</p>
+                </div>
+                <div class="hero__card">
+                    <div class="hero__card-top">
+                        <span class="hero__icon"><i class="ri-equalizer-line"></i></span>
+                        <span class="skills__tag">Aprendiendo</span>
+                    </div>
+                    <h3 class="heading-h4">WordPress &amp; CMS</h3>
+                    <p class="font-p-sm">Sitios sencillos y fáciles de actualizar.</p>
+                </div>
+            </div>
+
+            <a href="proyectos.html" class="btn btn--dark">Ver proyectos <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <div class="hero__aside">
             <div class="hero__image">
                 <picture class="hero__picture">
-                    <source srcset="media/" type="image/avif">
-                    <source srcset="media/" type="image/webp">
-                    <img src="media/" alt="Foto Lucas">
+                    <source srcset="media/foto.avif" type="image/avif">
+                    <source srcset="media/foto.webp" type="image/webp">
+                    <img src="media/foto.jpg" alt="Foto de Lucas">
                 </picture>
-                <div class="image-cards">
-                    <div class="image__card-left">
-                        <span>FORMACIÓN</span>
-                        <P>Estudiando diseño web,
-                            WordPress y UX/UI</P>
-                    </div>
-                    <div class="image__card-right">
-                        <span>ESTADO</span>
-                        <P>Disponible para proyectos</P>
-                    </div>
+                <div class="image__content">
+                    <span class="hero__small">LUCAS · DISEÑADOR WEB EN FORMACIÓN</span>
+                </div>
+            </div>
+
+            <div class="image-cards">
+                <div class="image__card-left">
+                    <span>FORMACIÓN</span>
+                    <p>Estudiando diseño web, WordPress y UX/UI</p>
+                </div>
+                <div class="image__card-right">
+                    <span>ESTADO</span>
+                    <p>Disponible para proyectos</p>
                 </div>
             </div>
         </div>
 
-    </section>
+    </div>
+</section>
 
     <!-- Mi proceso -->
 
-    <section class="section proceso">
-        <div class="proceso__block block">
-            <div class="proceso__top">
-                <span class="eyebrow">MI PROCESO</span>
-                <h2>Cómo trabajo cada proyecto</h2>
+<section class="section proceso">
+    <div class="proceso__block block">
+        <div class="proceso__top">
+            <span class="proceso__eyebrow">MI PROCESO</span>
+            <h2 class="heading-h3">Cómo trabajo cada proyecto</h2>
+        </div>
+        <div class="proceso__cards">
+            <div class="proceso__card">
+                <span class="proceso__step">01 / ENTENDER</span>
+                <h3 class="heading-h4">Entender</h3>
+                <p class="font-p-sm">Hablo contigo para entender qué necesitas.</p>
             </div>
-            <div class="proceso__cards">
-                <div class="proceso__card">
-                    <span>01 / ENTENDER</span>
-                    <h3>Entender</h3>
-                    <p>Hablo contigo para entender qué necesitas.</p>
-                </div>
-
-                <div class="proceso__card">
-                    <span>02 / DISEÑAR</span>
-                    <h3>Diseñar</h3>
-                    <p>Diseño en Figma la estructura y el estilo.</p>
-                </div>
-
-                <div class="proceso__card">
-                    <span>03 / MAQUETAR</span>
-                    <h3>Maquetar</h3>
-                    <p>Lo construyo con HTML y CSS.</p>
-                </div>
-
+            <div class="proceso__card">
+                <span class="proceso__step">02 / DISEÑAR</span>
+                <h3 class="heading-h4">Diseñar</h3>
+                <p class="font-p-sm">Diseño en Figma la estructura y el estilo.</p>
+            </div>
+            <div class="proceso__card">
+                <span class="proceso__step">03 / MAQUETAR</span>
+                <h3 class="heading-h4">Maquetar</h3>
+                <p class="font-p-sm">Lo construyo con HTML y CSS.</p>
             </div>
         </div>
-    </section>
+    </div>
+</section>
+</main>
 
     <!-- Footer -->
 
@@ -148,13 +151,13 @@
                             <li><a href="sobremi.html">Sobre mí</a></li>
                             <li><a href="proyectos.html">Proyectos</a></li>
                             <li><a href="habilidades.html">Habilidades</a></li>
-                            <li><a href="contact.html">Contacto</a></li>
+                            <li><a href="contacto.html">Contacto</a></li>
                         </ul>
                     </div>
 
                     <div class="footer__right-center">
                         <span>CONTACTO DIRECTO</span>
-                        <a href="mailto:lucasmarcru12@gmail.com" class="font-label">lucasmarcru12@gmail.com</a>
+                        <a href="mailto:lucasmarcru12@gmail.com">lucasmarcru12@gmail.com</a>
                         <p class="small">Disponible para proyectos selectos y
                             colaboraciones de diseño de producto.</p>
                     </div>
@@ -169,12 +172,12 @@
                         </ul>
                     </div>
                 </div>
-                </div>
+            </div>
             <span class="footer__small">© 2026 Lucas. Todos los derechos reservados.</span>
+        </div>
     </footer>
 
 
-    
 </body>
 
 </html>
