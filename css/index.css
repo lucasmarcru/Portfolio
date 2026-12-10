@@ -32,6 +32,8 @@
     /*Blanco de tarjetas y texto sobre primary*/
     --color-success: #059669;
     /*Verde, Un indicador de "disponible"*/
+    --color-success-secondary: #047857;
+    /*Verde, Un indicador de "disponible"*/
 
     /* Sizes */
 
@@ -75,14 +77,14 @@
     /* Valor ideal = Tamaño del texto / 1280px (Tamaño de la web) * 100 */
     /* Valor mínimo = Tamaño del texto * pantalla del movil / 1280px. Este resultado nos daría una idea del tamaño mínimo que podríamos necesitar.*/
 
---font-h1: 700 clamp(2.75rem, 5.6vw, 4.5rem) / 1.05 "DM Sans", sans-serif;
---font-h2: 700 clamp(2rem, 3.75vw, 3rem) / 1.1 "DM Sans", sans-serif;
---font-h3: 600 clamp(1.5rem, 2.5vw, 2rem) / 1.2 "DM Sans", sans-serif;
---font-h4: 600 1.375rem / 1.3 "DM Sans", sans-serif;
+    --font-h1: 700 clamp(2.75rem, 5.6vw, 4.5rem) / 1.05 "DM Sans", sans-serif;
+    --font-h2: 700 clamp(2rem, 3.75vw, 3rem) / 1.1 "DM Sans", sans-serif;
+    --font-h3: 600 clamp(1.5rem, 2.5vw, 2rem) / 1.2 "DM Sans", sans-serif;
+    --font-h4: 600 1.375rem / 1.3 "DM Sans", sans-serif;
 
---font-p-sm: 400 .875rem / 1.6 "Inter", sans-serif;
---font-p: 400 1rem / 1.6 "Inter", sans-serif;
---font-p-lg: 400 1.125rem / 1.55 "Inter", sans-serif;
+    --font-p-sm: 400 .875rem / 1.6 "Inter", sans-serif;
+    --font-p: 400 1rem / 1.6 "Inter", sans-serif;
+    --font-p-lg: 400 1.125rem / 1.55 "Inter", sans-serif;
 
     --font-link: 600 .875rem / 1.4 "Inter", sans-serif;
     /* 14px, botones */
@@ -282,14 +284,16 @@ a,
 .header {
     position: sticky;
     top: 0;
-    z-index: 10; /* Para mantenerla por encima del contenido */
+    z-index: 10;
+    /* Para mantenerla por encima del contenido */
     display: flex;
     justify-content: space-between;
     align-items: center;
     height: 5rem;
     padding: 0 var(--size-xl);
     background-color: rgba(245, 243, 239, 0.85);
-    backdrop-filter: blur(24px); /* Desenfoca lo que pasa por detrás */
+    backdrop-filter: blur(24px);
+    /* Desenfoca lo que pasa por detrás */
     border-bottom: 1px solid var(--color-border);
     box-shadow: 0 16px 36px -12px rgba(40, 32, 24, 0.08);
 }
@@ -359,6 +363,7 @@ a,
         padding: var(--size-md) 0 0 0;
     }
 }
+
 .hero__eyebrow {
     align-self: flex-start;
     display: flex;
@@ -369,7 +374,7 @@ a,
     border-radius: var(--radius-full);
     color: var(--color-span-muted);
     font: var(--font-label);
-    
+
 
     &::before {
         display: inline-block;
@@ -491,6 +496,7 @@ a,
     border-radius: var(--radius-md);
     box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
 }
+
 .about__card p {
     color: var(--color-span-muted);
 }
@@ -530,7 +536,8 @@ a,
     gap: 12px;
     padding: var(--size-sm);
     background-color: rgba(255, 255, 255, 0.8);
-    backdrop-filter: blur(12px); /* La mitad que en figma */
+    backdrop-filter: blur(12px);
+    /* La mitad que en figma */
     border-radius: var(--radius-md);
 
     & i {
@@ -557,9 +564,9 @@ a,
     justify-content: space-between;
     gap: var(--size-lg);
 
-& p {
-    max-width: 24rem;
-}
+    & p {
+        max-width: 24rem;
+    }
 
 }
 
@@ -706,13 +713,15 @@ a,
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-shrink: 0; /* Para evitar que se encoja unnelemento cuando falta espacio */
+    flex-shrink: 0;
+    /* Para evitar que se encoja unnelemento cuando falta espacio */
     width: 40px;
     height: 40px;
     font-size: 1.25rem;
     background-color: var(--color-white);
     border-radius: var(--radius-sm);
 }
+
 .skills__item div span {
     display: block;
     font: var(--font-link-lg);
@@ -808,7 +817,7 @@ a,
     gap: var(--size-lg);
     padding-bottom: 2.5rem;
     border-bottom: 1px solid var(--color-border);
-  
+
 }
 
 .footer__left {
@@ -851,9 +860,9 @@ a,
     }
 
     & p {
-    color: var(--color-text-muted);
-    font: var(--font-p-sm);
-}
+        color: var(--color-text-muted);
+        font: var(--font-p-sm);
+    }
 
 }
 
@@ -878,6 +887,7 @@ a,
     border: 1px solid var(--color-border);
     border-radius: var(--radius-full);
 }
+
 .footer__small {
     display: flex;
     align-items: start;
@@ -885,3 +895,285 @@ a,
     font: var(--font-label);
     color: var(--color-span-muted);
 }
+
+/* Sobre mi */
+
+/*
+.about__bottom {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: var(--size-xl);
+}
+
+.hero__label {
+    font: var(--font-label);
+    padding-bottom: var(--size-sm);
+    color: var(--color-span-muted);
+}
+
+.hero__cards {
+    display: flex;
+    gap: var(--size-sm);
+}
+.hero__text {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 40px;
+}
+
+.hero__card {
+    flex: 1;
+    background-color: var(--color-picture-lucas);
+    display: flex;
+    flex-direction: column;
+    padding: var(--size-md);
+    border-radius: var(--radius-xl);
+}
+
+.hero__card-top {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-md);
+}
+
+.hero__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    font-size: 1.25rem;
+    background-color: var(--color-white);
+    border-radius: var(--radius-full);
+    color: var(--color-primary)
+}
+.about__icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.skills__tag {
+padding: 2px 8px;
+}
+
+.hero__aside {
+    display: flex;
+    flex-direction: column;
+}
+
+.image-cards {
+    display: flex;
+    padding-top: var(--size-md);
+    flex-wrap: wrap;
+}
+
+.image__card-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: var(--size-sm);
+
+    & span {
+        color: var(--color-primary);
+    }
+}
+
+.image__card-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: var(--size-sm);
+
+    & span {
+        color: var(--color-success-secondary);
+    }
+}
+
+.hero__about p,
+.proceso p {
+    color: var(--color-text-muted);
+}
+
+.hero__about .image-cards p {
+    color: var(--color-text);
+}
+
+.hero__about .hero__content .btn {
+    align-self: flex-start;
+}
+.hero__about {
+    padding-block: var(--size-xl);
+}*/
+
+/* Tarjetas de especialidades */
+.hero__cards {
+    display: flex;
+    gap: 0.75rem;
+    align-items: stretch;
+}
+
+.hero__card {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 198px;
+    padding: 1rem;
+    border-radius: var(--radius-lg);
+    background-color: var(--color-picture-lucas);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Contenido superior de cada tarjeta */
+.hero__card-top {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+/* Iconos */
+.hero__icon {
+    width: 32px;
+    height: 32px;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+/* Etiqueta de aprendizaje */
+.hero__card .skills__tag {
+    align-self: flex-start;
+}
+/* =====================================
+   SECCIÓN PROCESO
+   ===================================== */
+
+.proceso {
+    background-color: var(--color-bg);
+    padding: 3.5rem 4rem 4rem;
+}
+
+.proceso__block {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.proceso__top {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.proceso__eyebrow {
+    color: var(--color-primary);
+    font: var(--font-label);
+    text-transform: uppercase;
+}
+
+.proceso__top h2 {
+    font: 600 clamp(1.5rem, 2.5vw, 2rem) / 1.2 "DM Sans", sans-serif;
+    letter-spacing: -0.025em;
+}
+
+/* Tres tarjetas en horizontal */
+.proceso__cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+/* Tarjeta individual */
+.proceso__card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 1.25rem;
+    min-width: 0;
+    background-color: var(--color-picture-lucas);
+    border-radius: var(--radius-lg);
+}
+
+/* Número y nombre del paso */
+.proceso__step {
+    color: var(--color-primary);
+    font: var(--font-label);
+    text-transform: uppercase;
+}
+
+/* Título de cada paso */
+.proceso__card h3 {
+    font: 600 1rem / 1.3 "DM Sans", sans-serif;
+}
+
+/* Descripción */
+.proceso__card p {
+    font: var(--font-p-sm);
+    color: var(--color-text-muted);
+}
+/* =====================================
+   RESPONSIVE - SOBRE MÍ
+   ===================================== */
+
+@media (max-width: 900px) {
+
+    .hero__about .hero__block {
+        flex-wrap: wrap;
+    }
+
+    .hero__about .hero__content,
+    .hero__about .hero__aside {
+        flex: 1 1 100%;
+    }
+
+    .hero__about .hero__aside {
+        align-items: flex-start;
+    }
+
+    .hero__about .hero__image,
+    .hero__about .image-cards {
+        max-width: 100%;
+    }
+
+    .hero__about .hero__image {
+        height: 380px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .hero__about {
+        padding: 2.5rem 1.25rem;
+    }
+
+    .hero__about .hero__title {
+        font-size: 2rem;
+        padding-right: 0;
+    }
+
+    .hero__cards {
+        flex-direction: column;
+    }
+
+    .hero__card {
+        min-height: auto;
+        gap: 1rem;
+    }
+
+    .hero__about .image-cards {
+        flex-direction: column;
+    }
+
+    .proceso {
+        padding: 3rem 1.25rem;
+    }
+
+    .proceso__cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero__about .hero__image {
+        height: 340px;
+    }
+}
+
+
