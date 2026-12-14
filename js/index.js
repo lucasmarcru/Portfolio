@@ -1,0 +1,1 @@
+// Mínimo tres interacciones. sliders, carruseles. 
