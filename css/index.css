@@ -624,8 +624,6 @@ a,
     gap: var(--size-sm);
 }
 
-.home__projects-image {}
-
 .projects__card-last {
     display: flex;
     flex-direction: column;
