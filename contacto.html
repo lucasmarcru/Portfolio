@@ -17,9 +17,7 @@
 
     <header class="header">
         <a href="index.html" class="header__logo">Lucas</a>
-
         <nav>
-
             <ul class="header__nav" id="menu">
                 <li><a href="index.html" class="menu-link">Inicio</a></li>
                 <li><a href="sobremi.html" class="menu-link">Sobre mí</a></li>
@@ -32,51 +30,172 @@
     </header>
 </body>
 
-    <!-- Footer -->
+<!-- Contacto -->
 
-    <footer class="footer">
-        <div class="footer__block">
-            <div class="footer__content">
-                <div class="footer__left">
-                    <a href="index.html" class="header__logo">Lucas</a>
-                    <p class="small">Diseñando experiencias digitales memorables con
-                        enfoque editorial, solidez arquitectónica y calidez
-                        orgánica.</p>
+<main>
+    <section class="hero hero__section">
+        <div class="contact__block block">
+
+            <div class="contact__top">
+                <span class="hero__eyebrow">CONTACTO</span>
+                <h1>Hablemos de tu proyecto</h1>
+                <p>Cuéntame qué necesitas y te respondo lo antes posible.</p>
+            </div>
+
+            <div class="contact__cards">
+                <div class="contact__card">
+                    <div class="contact__card-top">
+                        <span class="contact__icon">
+                            <i class="ri-linkedin-fill"></i>
+                        </span>
+                        <a href="#" class="link" aria-label="LinkedIn">
+                            <i class="ri-arrow-right-up-line"></i>
+                        </a>
+                    </div>
+                    <h2 class="heading-4">LinkedIn</h2>
+                    <p class="font-p-sm">Perfil profesional y trayectoria</p>
                 </div>
 
-                <div class="footer__right">
-                    <div class="footer__right-left">
-                        <span>NAVEGACIÓN</span>
-                        <ul>
-                            <li><a href="index.html">Inicio</a></li>
-                            <li><a href="sobremi.html">Sobre mí</a></li>
-                            <li><a href="proyectos.html">Proyectos</a></li>
-                            <li><a href="habilidades.html">Habilidades</a></li>
-                            <li><a href="contacto.html">Contacto</a></li>
-                        </ul>
+                <div class="contact__card">
+                    <div class="contact__card-top">
+                        <span class="contact__icon">
+                            <i class="ri-github-fill"></i>
+                        </span>
+                        <a href="#" class="link" aria-label="GitHub">
+                            <i class="ri-arrow-right-up-line"></i>
+                        </a>
                     </div>
+                    <h2 class="heading-4">GitHub</h2>
+                    <p class="font-p-sm">Repositorios y código</p>
+                </div>
 
-                    <div class="footer__right-center">
-                        <span>CONTACTO DIRECTO</span>
-                       <a href="mailto:lucasmarcru12@gmail.com">lucasmarcru12@gmail.com</a>
-                        <p class="small">Disponible para proyectos selectos y
-                            colaboraciones de diseño de producto.</p>
+                <div class="contact__card">
+                    <div class="contact__card-top">
+                        <span class="contact__icon">
+                            <i class="ri-instagram-line"></i>
+                        </span>
+                        <a href="#" class="link" aria-label="Instagram">
+                            <i class="ri-arrow-right-up-line"></i>
+                        </a>
                     </div>
-
-                    <div class="footer__right-right">
-                        <span class="small">REDES</span>
-                        <ul class="footer__media">
-                            <li><a class="footer__icon" href="#"><i class="ri-twitter-x-line"></i></a></li>
-                            <li><a class="footer__icon" href="#"><i class="ri-linkedin-box-line"></i></a></li>
-                            <li><a class="footer__icon" href="#"><i class="ri-dribbble-line"></i></a></li>
-                            <li><a class="footer__icon" href="#"><i class="ri-github-fill"></i></a></li>
-                        </ul>
-                    </div>
+                    <h2 class="heading-4">Instagram</h2>
+                    <p class="font-p-sm">Seguir en Instagram</p>
                 </div>
             </div>
-            <span class="footer__small">© 2026 Lucas. Todos los derechos reservados.</span>
+
+            <div class="contact__content">
+                <iframe class="contact__map"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12322.487684274334!2d-0.3815620739463392!3d39.45527661374534!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6048cdf29556f9%3A0x7192152a61e92151!2sEn%20Corts%2C%20Quatre%20Carreres%2C%20Valencia!5e0!3m2!1ses!2ses!4v1794844198724!5m2!1ses!2ses"
+                    allowfullscreen loading="lazy" title="Mapa de ubicación"
+                    referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+                <div class="contact__form">
+
+                    <div class="contact__heading">
+                        <h2>Envíame un mensaje</h2>
+                        <p>
+                            Cuéntame qué necesitas y te responderé lo antes posible.
+                            También puedes escribirme a
+                            lucasmarcru12@gmail.com.
+                        </p>
+                    </div>
+                    <form class="form" action="#" method="post">
+                        <div class="form__columns">
+                            <div class="form__field">
+                                <label for="name">Nombre</label>
+                                <input id="name" name="name" type="text" placeholder="Nombre" required>
+                            </div>
+
+                            <div class="form__field">
+                                <label for="surname">Apellidos</label>
+                                <input id="surname" name="surname" type="text" placeholder="Apellidos" required>
+                            </div>
+
+                        </div>
+                        <div class="form__field">
+                            <label for="email">Correo electrónico</label>
+                            <input id="email" name="email" type="email" placeholder="Correo electrónico" required>
+                        </div>
+                        <div class="form__field">
+                            <label for="services">Servicio</label>
+                            <select name="services" id="services" required>
+                                <option value="" selected disabled>
+                                    Selecciona el servicio
+                                </option>
+                                <option value="diseno-ux-ui">Diseño UX/UI</option>
+                                <option value="diseno-web">Diseño web</option>
+                                <option value="redisenio">Rediseño web</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form__field">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" placeholder="Cuéntame sobre tu proyecto"
+                                required></textarea>
+                        </div>
+                        <div class="form__field form__field--acceptance">
+                            <input id="acceptance" name="acceptance" type="checkbox" required>
+                            <label for="acceptance">
+                                He leído y acepto la política de privacidad
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn--submit">
+                            Enviar
+                            <i class="ri-arrow-right-up-line"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
         </div>
-    </footer>
+    </section>
+</main>
+
+
+<!-- Footer -->
+
+<footer class="footer">
+    <div class="footer__block">
+        <div class="footer__content">
+            <div class="footer__left">
+                <a href="index.html" class="header__logo">Lucas</a>
+                <p class="small">Diseñando experiencias digitales memorables con
+                    enfoque editorial, solidez arquitectónica y calidez
+                    orgánica.</p>
+            </div>
+
+            <div class="footer__right">
+                <div class="footer__right-left">
+                    <span>NAVEGACIÓN</span>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="sobremi.html">Sobre mí</a></li>
+                        <li><a href="proyectos.html">Proyectos</a></li>
+                        <li><a href="habilidades.html">Habilidades</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__right-center">
+                    <span>CONTACTO DIRECTO</span>
+                    <a href="mailto:lucasmarcru12@gmail.com">lucasmarcru12@gmail.com</a>
+                    <p class="small">Disponible para proyectos selectos y
+                        colaboraciones de diseño de producto.</p>
+                </div>
+
+                <div class="footer__right-right">
+                    <span class="small">REDES</span>
+                    <ul class="footer__media">
+                        <li><a class="footer__icon" href="#"><i class="ri-twitter-x-line"></i></a></li>
+                        <li><a class="footer__icon" href="#"><i class="ri-linkedin-box-line"></i></a></li>
+                        <li><a class="footer__icon" href="#"><i class="ri-dribbble-line"></i></a></li>
+                        <li><a class="footer__icon" href="#"><i class="ri-github-fill"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <span class="footer__small">© 2026 Lucas. Todos los derechos reservados.</span>
+    </div>
+</footer>
 
 
 </body>
