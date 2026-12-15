@@ -654,6 +654,12 @@ a,
 
 }
 
+.project__picture {
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+}
+
 .projects__tools {
     display: flex;
     gap: var(--size-xs);
@@ -1272,7 +1278,7 @@ a,
 .projects__bottom {
     display: flex;
     flex-direction: column;
-    gap: var(--size-xs);
+    gap: 40px;
 }
 
 .projects__bottom-top {
@@ -1314,7 +1320,7 @@ a,
 .card__botton-content {
     display: flex;
     gap: 12px;
-    padding-bottom: var(--size-xxl);
+  
 }
 
 @media (max-width: 600px) {
