@@ -26,6 +26,7 @@
                 <li><a href="proyectos.html" class="menu-link">Proyectos</a></li>
                 <li><a href="habilidades.html" class="menu-link">Habilidades</a></li>
             </ul>
+            <!-- PEC 5: este botón tendrá que abrir y cerrar el menú móvil con JavaScript. -->
             <a href="#menu" class="header__burger" aria-label="Abrir menú"><i class="ri-menu-line"></i></a>
         </nav>
         <a href="contacto.html" class="btn btn--dark">Contacto</a>
@@ -33,231 +34,234 @@
 
     <!-- Hero -->
 
-    <section class="hero">
-        <div class="hero__block block">
-            <div class="hero__content">
-                <span class="hero__eyebrow">PORTAFOLIO · 2026</span>
-                <h1 class="hero__title">Diseño webs que se sienten bien</h1>
-                <p class="font-p-lg">Creo webs claras y cuidadas para pequeñas y medianas empresas.</p>
-                <div class="hero__buttons">
-                    <a href="proyectos.html" class="btn btn--dark">Ver proyectos</a>
-                    <a href="sobremi.html" class="btn btn--light">Sobre mí
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z">
-                            </path>
-                        </svg>
-                    </a>
+    <main>
+        <section class="hero">
+            <div class="hero__block block">
+                <div class="hero__content">
+                    <span class="hero__eyebrow">PORTAFOLIO · 2026</span>
+                    <h1 class="hero__title">Diseño webs que se sienten bien</h1>
+                    <p class="font-p-lg">Creo webs claras y cuidadas para pequeñas y medianas empresas.</p>
+                    <div class="hero__buttons">
+                        <a href="proyectos.html" class="btn btn--dark">Ver proyectos</a>
+                        <a href="sobremi.html" class="btn btn--light">Sobre mí
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                    <ul class="hero__checks">
+                        <li><i class="ri-checkbox-circle-line"></i> Código limpio</li>
+                        <li><i class="ri-checkbox-circle-line"></i> Frontend semántico</li>
+                    </ul>
                 </div>
-                <ul class="hero__checks">
-                    <li><i class="ri-checkbox-circle-line"></i> Código limpio</li>
-                    <li><i class="ri-checkbox-circle-line"></i> Frontend semántico</li>
+                <div class="hero__image">
+                    <picture class="hero__picture">
+                        <source srcset="media/lucas.avif" type="image/avif">
+                        <source srcset="media/lucas.webp" type="image/webp">
+                        <img src="media/lucas.jpg" alt="Foto Lucas">
+                    </picture>
+                    <div class="image__content">
+                        <span class="hero__small">LUCAS · DISEÑADOR WEB</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About me -->
+
+        <section class="about section">
+            <div class="about__block block">
+                <div class="about__content">
+                    <span class="about__eyebrow">SOBRE MI</span>
+                    <h2 class="about__title">Un enfoque centrado en la
+                        claridad y el detalle</h2>
+                    <p class="about__p">Estoy formándome en diseño web, WordPress y UX/UI. Me gusta cuidar los detalles:
+                        que una web sea clara, rápida y fácil de usar.</p>
+                    <div class="about__cards">
+                        <div class="about__card">
+                            <h3>3</h3>
+                            <p>Módulos de formación</p>
+                        </div>
+                        <div class="about__card">
+                            <h3>2</h3>
+                            <p>Proyectos en desarrollo</p>
+                        </div>
+                        <div class="about__card">
+                            <h3 class="about__h3">Disponible</h3>
+                            <p>Para proyectos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__image">
+                    <picture class="about__picture">
+                        <source srcset="media/bocetado.avif" type="image/avif">
+                        <source srcset="media/bocetado.webp" type="image/webp">
+                        <img src="media/bocetado.jpg" alt="Bocetado">
+                    </picture>
+                    <div class="about__image-content">
+                        <i class="ri-pencil-ruler-2-line"></i>
+                        <span class="about__small">Bocetado analógico, despliegue digital</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Projects -->
+
+        <section class="projects section">
+            <div class="projects__block block">
+                <div class="projects__header">
+                    <div class="header__left">
+                        <span class="projects__eyebrow">PROYECTOS SELECIONADOS</span>
+                        <h2>Trabajos recientes con foco en
+                            impacto</h2>
+                    </div>
+                    <p>Casos de estudio donde la arquitectura visual y la
+                        precisión interactiva generan resultados
+                        cuantificables.</p>
+                </div>
+
+                <div class="projects__cards">
+                    <div class="projects__card">
+                        <div class="projects-card-top"><span class="eyebrow">En desarrollo</span><span
+                                class="small">2025</span></div>
+                        <picture class="home__projects-image">
+                            <source srcset="media/servicesport.avif" type="image/avif">
+                            <source srcset="media/servicesport.webp" type="image/webp">
+                            <img src="media/servicesport.jpg" alt="ServiceSport">
+                        </picture>
+                        <div class="projects-card-bottom">
+                            <h3>ServiceSport, rediseño
+                                conceptual</h3>
+                            <p>Rediseño conceptual de la web de una empresa
+                                de reparación y mantenimiento de equipos de
+                                gimnasio.</p>
+                            <ul class="projects__tools">
+                                <li class="project__icon">UX/UI</li>
+                                <li class="project__icon">Web</li>
+                                <li class="project__icon">Rediseño</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="projects__card">
+                        <div class="projects-card-top"><span class="eyebrow">En desarrollo</span><span
+                                class="small">2025</span></div>
+                        <picture class="home__projects-image">
+                            <source srcset="media/car.avif" type="image/avif">
+                            <source srcset="media/car.webp" type="image/webp">
+                            <img src="media/car.jpg" alt="Foto de marca de vehículos">
+                        </picture>
+                        <div class="projects-card-bottom">
+                            <h3>Web de marca de coches</h3>
+                            <p>Web de una marca de coches eléctricos,
+                                diseñada con IA.</p>
+                            <ul class="projects__tools">
+                                <li class="project__icon">Web</li>
+                                <li class="project__icon">UX/UI</li>
+                                <li class="project__icon">IA</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="projects__card-last">
+                        <div class="projects-card-content"><i class="ri-chat-4-line"></i>
+                            <h3>¿Tienes un proyecto?
+                                Hablemos.</h3>
+                            <p>Si buscas rediseñar tu producto actual,
+                                elevar la percepción de tu marca o
+                                construir una presencia digital desde cero,
+                                estaré encantado de colaborar.</p>
+                        </div>
+                        <a href="mailto:lucasmarcru12@gmail.com" class="btn btn--dark-email">Iniciar conversacion<i
+                                class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Skills -->
+
+        <section class="skills section">
+            <div class="skills__block block">
+                <div class="skills__header">
+                    <span class="skills__eyebrow">HABILIDADES Y HERRAMIENTAS</span>
+                    <h2>Herramientas y tecnologías</h2>
+                </div>
+                <ul class="skills__grid">
+                    <li class="skills__item">
+                        <span class="skills__icon"><i class="ri-figma-line"></i></span>
+                        <div>
+                            <span>Figma</span>
+                            <p>Diseño colaborativo & UI</p>
+                        </div>
+                    </li>
+                    <li class="skills__item">
+                        <span class="skills__icon"><i class="ri-code-line"></i></span>
+                        <div>
+                            <span>HTML y CSS</span>
+                            <p>Semántica y maquetación</p>
+                        </div>
+                    </li>
+                    <li class="skills__item">
+                        <span class="skills__icon"><i class="ri-github-line"></i></span>
+                        <div>
+                            <span>Git y GitHub</span>
+                            <p>Control de versiones</p>
+                        </div>
+                    </li>
+                    <li class="skills__item">
+                        <span class="skills__icon"><i class="ri-javascript-line"></i></span>
+                        <div>
+                            <span>JavaScript</span>
+                            <p>Interacciones</p>
+                        </div>
+                        <span class="skills__tag">Aprendiendo</span>
+                    </li>
+                    <li class="skills__item">
+                        <span class="skills__icon"><i class="ri-wordpress-line"></i></span>
+                        <div>
+                            <span>WordPress</span>
+                            <p>CMS & gestión web</p>
+                        </div>
+                        <span class="skills__tag">Aprendiendo</span>
+                    </li>
+                    <li class="skills__item">
+                        <span class="skills__icon"><i class="ri-layout-line"></i></span>
+                        <div>
+                            <span>Diseño UX/UI</span>
+                            <p>Flujos e interfaces</p>
+                        </div>
+                    </li>
                 </ul>
+
             </div>
-            <div class="hero__image">
-                <picture class="hero__picture">
-                    <source srcset="media/lucas.avif" type="image/avif">
-                    <source srcset="media/lucas.webp" type="image/webp">
-                    <img src="media/lucas.jpg" alt="Foto Lucas">
-                </picture>
-                <div class="image__content">
-                    <span class="hero__small">LUCAS · DISEÑADOR WEB</span>
+        </section>
+
+        <!-- CTA -->
+
+        <section class="cta section">
+            <div class="cta__block block">
+                <span class="cta__eyebrow">Disponible para nuevos proyectos</span>
+                <h2 class="heading-h1">¿Creamos algo
+                    extraordinario juntos?</h2>
+                <p>Actualmente disponible para proyectos freelance, colaboraciones de
+                    diseño de producto y consultoría estratégica de interfaces.</p>
+                <div class="cta__buttons">
+                    <a href="mailto:lucasmarcru12@gmail.com" class="font-link-lg"><i
+                            class="ri-mail-line"></i>lucasmarcru12@gmail.com</a>
+                    <a href="proyectos.html" class="btn btn--light">Ver proyectos<i class="ri-arrow-right-line"></i></a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About me -->
-
-    <section class="about section">
-        <div class="about__block block">
-            <div class="about__content">
-                <span class="about__eyebrow">SOBRE MI</span>
-                <h2 class="about__title">Un enfoque centrado en la
-                    claridad y el detalle</h2>
-                <p class="about__p">Estoy formándome en diseño web, WordPress y UX/UI. Me gusta cuidar los detalles:
-                    que una web sea clara, rápida y fácil de usar.</p>
-                <div class="about__cards">
-                    <div class="about__card">
-                        <h3>3</h3>
-                        <p>Módulos de formación</p>
-                    </div>
-                    <div class="about__card">
-                        <h3>2</h3>
-                        <p>Proyectos en desarrollo</p>
-                    </div>
-                    <div class="about__card">
-                        <h3 class="about__h3">Disponible</h3>
-                        <p>Para proyectos</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="about__image">
-                <picture class="about__picture">
-                    <source srcset="media/bocetado.avif" type="image/avif">
-                    <source srcset="media/bocetado.webp" type="image/webp">
-                    <img src="media/bocetado.jpg" alt="Bocetado">
-                </picture>
-                <div class="about__image-content">
-                    <i class="ri-pencil-ruler-2-line"></i>
-                    <span class="about__small">Bocetado analógico, despliegue digital</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- Projects -->
-
-    <section class="projects section">
-        <div class="projects__block block">
-            <div class="projects__header">
-                <div class="header__left">
-                    <span class="projects__eyebrow">PROYECTOS SELECIONADOS</span>
-                    <h2>Trabajos recientes con foco en
-                        impacto</h2>
-                </div>
-                <p>Casos de estudio donde la arquitectura visual y la
-                    precisión interactiva generan resultados
-                    cuantificables.</p>
-            </div>
-
-            <div class="projects__cards">
-                <div class="projects__card">
-                    <div class="projects-card-top"><span class="eyebrow">En desarrollo</span><span
-                            class="small">2025</span></div>
-                    <picture class="home__projects-image">
-                        <source srcset="media/servicesport.avif" type="image/avif">
-                        <source srcset="media/servicesport.webp" type="image/webp">
-                        <img src="media/servicesport.jpg" alt="ServiceSport">
-                    </picture>
-                    <div class="projects-card-bottom">
-                        <h3>ServiceSport, rediseño
-                            conceptual</h3>
-                        <p>Rediseño conceptual de la web de una empresa
-                            de reparación y mantenimiento de equipos de
-                            gimnasio.</p>
-                        <ul class="projects__tools">
-                            <li class="project__icon">UX/UI</li>
-                            <li class="project__icon">Web</li>
-                            <li class="project__icon">Rediseño</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="projects__card">
-                    <div class="projects-card-top"><span class="eyebrow">En desarrollo</span><span
-                            class="small">2025</span></div>
-                    <picture class="home__projects-image">
-                        <source srcset="media/car.avif" type="image/avif">
-                        <source srcset="media/car.webp" type="image/webp">
-                        <img src="media/car.jpg" alt="Foto de marca de vehículos">
-                    </picture>
-                    <div class="projects-card-bottom">
-                        <h3>Web de marca de coches</h3>
-                        <p>Web de una marca de coches eléctricos,
-                            diseñada con IA.</p>
-                        <ul class="projects__tools">
-                            <li class="project__icon">Web</li>
-                            <li class="project__icon">UX/UI</li>
-                            <li class="project__icon">IA</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="projects__card-last">
-                    <div class="projects-card-content"><i class="ri-chat-4-line"></i>
-                        <h3>¿Tienes un proyecto?
-                            Hablemos.</h3>
-                        <p>Si buscas rediseñar tu producto actual,
-                            elevar la percepción de tu marca o
-                            construir una presencia digital desde cero,
-                            estaré encantado de colaborar.</p>
-                    </div>
-                    <a href="mailto:lucasmarcru12@gmail.com" class="btn btn--dark-email">Iniciar conversacion<i
-                            class="ri-arrow-right-line"></i></a>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- Skills -->
-
-    <section class="skills section">
-        <div class="skills__block block">
-            <div class="skills__header">
-                <span class="skills__eyebrow">HABILIDADES Y HERRAMIENTAS</span>
-                <h2>Herramientas y tecnologías</h2>
-            </div>
-            <ul class="skills__grid">
-                <li class="skills__item">
-                    <span class="skills__icon"><i class="ri-figma-line"></i></span>
-                    <div>
-                        <span>Figma</span>
-                        <p>Diseño colaborativo & UI</p>
-                    </div>
-                </li>
-                <li class="skills__item">
-                    <span class="skills__icon"><i class="ri-code-line"></i></span>
-                    <div>
-                        <span>HTML y CSS</span>
-                        <p>Semántica y maquetación</p>
-                    </div>
-                </li>
-                <li class="skills__item">
-                    <span class="skills__icon"><i class="ri-github-line"></i></span>
-                    <div>
-                        <span>Git y GitHub</span>
-                        <p>Control de versiones</p>
-                    </div>
-                </li>
-                <li class="skills__item">
-                    <span class="skills__icon"><i class="ri-javascript-line"></i></span>
-                    <div>
-                        <span>JavaScript</span>
-                        <p>Interacciones</p>
-                    </div>
-                    <span class="skills__tag">Aprendiendo</span>
-                </li>
-                <li class="skills__item">
-                    <span class="skills__icon"><i class="ri-wordpress-line"></i></span>
-                    <div>
-                        <span>WordPress</span>
-                        <p>CMS & gestión web</p>
-                    </div>
-                    <span class="skills__tag">Aprendiendo</span>
-                </li>
-                <li class="skills__item">
-                    <span class="skills__icon"><i class="ri-layout-line"></i></span>
-                    <div>
-                        <span>Diseño UX/UI</span>
-                        <p>Flujos e interfaces</p>
-                    </div>
-                </li>
-            </ul>
-
-        </div>
-    </section>
-
-    <!-- CTA -->
-
-    <section class="cta section">
-        <div class="cta__block block">
-            <span class="cta__eyebrow">Disponible para nuevos proyectos</span>
-            <h2 class="heading-h1">¿Creamos algo
-                extraordinario juntos?</h2>
-            <p>Actualmente disponible para proyectos freelance, colaboraciones de
-                diseño de producto y consultoría estratégica de interfaces.</p>
-            <div class="cta__buttons">
-                <a href="mailto:lucasmarcru12@gmail.com" class="font-link-lg"><i
-                        class="ri-mail-line"></i>lucasmarcru12@gmail.com</a>
-                <a href="proyectos.html" class="btn btn--light">Ver proyectos<i class="ri-arrow-right-line"></i></a>
-            </div>
-        </div>
-    </section>
+    </main>
 
     <!-- Footer -->
 
@@ -293,10 +297,9 @@
                     <div class="footer__right-right">
                         <span class="small">REDES</span>
                         <ul class="footer__media">
-                            <li><a class="footer__icon" href="#"><i class="ri-twitter-x-line"></i></a></li>
-                            <li><a class="footer__icon" href="#"><i class="ri-linkedin-box-line"></i></a></li>
-                            <li><a class="footer__icon" href="#"><i class="ri-dribbble-line"></i></a></li>
-                            <li><a class="footer__icon" href="#"><i class="ri-github-fill"></i></a></li>
+                                                        <li><a class="footer__icon" href="https://www.linkedin.com/in/lucas-mart%C3%ADnez-cruzans-26a271257/" aria-label="LinkedIn"><i class="ri-linkedin-box-line"></i></a></li>
+                            <li><a class="footer__icon" href="https://www.instagram.com/lucasmarcru/" aria-label="Instagram"><i class="ri-instagram-line"></i></a></li>
+                            <li><a class="footer__icon" href="https://github.com/lucasmarcru/Portfolio" aria-label="GitHub"><i class="ri-github-fill"></i></a></li>
                         </ul>
                     </div>
                 </div>
