@@ -34,7 +34,7 @@ Maqueta web de portfolio personal para la PEC 4, creada con HTML semántico y CS
 
 La estructura sigue las secciones y jerarquía visual del diseño de referencia. Se han organizado los estilos por componentes y páginas, y se han preparado imágenes alternativas mediante `<picture>`. El CSS aprovecha anidamiento nativo para agrupar reglas relacionadas. El formulario es una maqueta y todavía no envía mensajes.
 
-**Diseño Figma PEC 3:** añade aquí el enlace compartible al archivo o al prototipo usado como referencia.
+**Diseño Figma PEC 3:** https://www.figma.com/design/avva5ykfP4RSgHWoudrkx9/PEC-03?node-id=0-1&t=eHXquPn5I2xdRLUe-1
 
 ## Navegación entre páginas
 
