@@ -34,6 +34,16 @@ flowchart TD
 
 - **Página:** Inicio.
 - **Cómo funciona:** al cargar la página aparece una pantalla de bienvenida que cubre toda la web. Al hacer clic en ella (evento `click`), el JavaScript le añade la clase `hide`. Esa clase la desplaza hacia arriba y la desvanece con una transición de CSS, dejando ver la página.
+- **Solo la primera vez:** al hacer clic, se guarda en `sessionStorage` que el usuario ya la ha visto. Si vuelve a Inicio desde otra página, el JavaScript lo comprueba y quita la pantalla directamente con `remove()`, para no repetirla en cada visita. Al cerrar la pestaña, `sessionStorage` se borra y la bienvenida vuelve a aparecer.
+
+```mermaid
+flowchart TD
+    A[Se carga Inicio] --> B{¿Ya la ha visto en esta sesión?}
+    B -- Sí --> C[JS quita la pantalla de bienvenida]
+    B -- No --> D[Se muestra la bienvenida]
+    D --> E[El usuario hace clic]
+    E --> F[JS añade la clase hide y la apunta como vista]
+```
 
 ### 3. Brillo que sigue al cursor en el CTA
 
@@ -49,8 +59,8 @@ flowchart TD
 
 ## Bloques pendientes de la PEC 4
 
-- **Menú desplegable para móvil:** completado en esta PEC (interacción 1).
-- **Formulario de contacto:** en la PEC 4 se indicó que el formulario no envía mensajes, y sigue siendo así. Por ahora mantiene la validación de HTML (campos obligatorios y formato de correo). La validación con JavaScript y el envío real se dejan para el proyecto final.
+- **Menú desplegable para móvil:** en la PEC 4 estaba maquetado, pero no se abría. Completado en esta PEC (interacción 1).
+- **Formulario de contacto:** sin cambios. Mantiene la validación de HTML de la PEC 4 y no envía mensajes. El envío real queda para el proyecto final.
 
 ## Organización
 
