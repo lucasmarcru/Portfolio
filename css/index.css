@@ -131,6 +131,15 @@ ol {
     list-style: none;
 }
 
+button {
+    border: none;
+    background: none;
+
+    &:hover {
+        cursor: pointer;
+    }
+}
+
 
 
 /* Components */
@@ -286,6 +295,74 @@ a,
     }
 }
 
+/* Welcome screen */
+
+.welcome-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    /* Que se ponga por delante de todo. */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--color-surface);
+    color: var(--color-text);
+
+    cursor: pointer;
+
+    transition: transform 1s ease, opacity 1s ease; /* Para que cuando haga el transition lo haga despacio. Con ease empieza despacio y luego va mas rápido. */
+}
+
+.welcome-screen__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--size-md);
+
+    padding: var(--size-lg);
+    z-index: 2;
+}
+
+.welcome-screen__content h1 {
+    font: var(--font-h1);
+}
+
+.welcome-screen__content p {
+    max-width: 500px;
+}
+
+.welcome-screen__enter {
+    display: flex;
+    align-items: center;
+    gap: var(--size-xs);
+
+    padding-top: var(--size-lg);
+    color: var(--color-primary);
+    font: var(--font-link-lg);
+}
+
+.welcome-screen__decoration {
+    position: absolute; /* La colocamos donde quiera. */
+    right: 5%; /* separa un 5% del borde derecho de la pantalla de bienvenida. */
+    bottom: -15%; /* Para empujarla hacia abajo. */
+    font-size: 35rem;
+    font-weight: 700;
+    color: var(--color-primary-tint);
+    opacity: 0.5;
+}
+
+/* Asi escondemos la sección */
+
+.welcome-screen.hide {
+    transform: translateY(-100%);
+    /* Para que la imagen se desplace hacia arriba */
+    opacity: 0;
+    pointer-events: none;
+}
+
 /* Header */
 
 .header {
@@ -334,15 +411,69 @@ a,
 }
 
 .header__burger {
+    display: none;
 
-    @media (min-width: 756px) {
-        display: none;
+    @media (max-width: 756px) {
+        display: flex;
     }
 }
+
+
 
 .header .btn {
     align-self: center;
     padding: var(--size-xs) var(--size-md);
+}
+
+/* Popup */
+
+#popup-menu {
+    position: absolute;
+    top: calc(100% + 12px);
+    /* PopUp debajo del header */
+    right: var(--size-xl);
+    width: 250px;
+    height: auto;
+    background-color: var(--color-surface);
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    padding: var(--size-lg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    z-index: 20;
+    /* Para que el PopUp se muestre por encima. */
+
+    &.active {
+        display: flex;
+    }
+}
+
+.popup-menu__nav {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-sm);
+
+    & a {
+        display: flex;
+        flex-direction: column;
+        padding: 10px 12px;
+        color: var(--color-text);
+        border-radius: var(--radius-sm);
+        transition: background-color 500ms;
+
+        &:hover {
+            background-color: var(--color-border);
+        }
+    }
+}
+
+.close-popup {
+    align-self: flex-end;
+    font-size: 1.25rem;
+    color: var(--color-text-muted);
+    margin-bottom: var(--size-sm);
 }
 
 /* Hero */
@@ -690,7 +821,7 @@ a,
 }
 
 .project__picture {
-     display: block;
+    display: block;
     width: 100%;
     height: 220px;
     overflow: hidden;
@@ -772,7 +903,7 @@ a,
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    /* Para evitar que se encoja unnelemento cuando falta espacio */
+    /* Para evitar que se encoja un elemento cuando falta espacio */
     width: 40px;
     height: 40px;
     font-size: 1.25rem;
@@ -816,8 +947,6 @@ a,
         background-color: var(--color-success);
     }
 }
-
-/* Círculo con position absolute para que siga el cursor */
 
 .cta__block {
     display: flex;
@@ -1119,7 +1248,7 @@ a,
 .hero__projects .projects__block {
     display: flex;
     flex-direction: column;
-      gap: var(--size-xl);
+    gap: var(--size-xl);
 }
 
 .projects__top {
@@ -1127,17 +1256,17 @@ a,
     flex-direction: column;
     align-items: center;
     gap: var(--size-sm);
-      text-align: center;
+    text-align: center;
 }
 
 .projects__top .hero__eyebrow {
-   align-self: center;
+    align-self: center;
     background-color: var(--color-bg);
     padding: var(--size-xxs) 12px;
 }
 
 .projects__cards {
-      display: grid;
+    display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: var(--size-md);
     width: 100%;
@@ -1163,15 +1292,16 @@ a,
     width: 100%;
 
     & .skills__tag {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--size-xs);
-    margin-bottom: 0;
-    padding: var(--size-xxs) 12px;
-    background-color: var(--color-primary-tint);
-    color: var(--color-primary-dark);
-    font: var(--font-label);
-    border-radius: var(--radius-full);
+        display: inline-flex;
+        align-items: center;
+        gap: var(--size-xs);
+        margin-bottom: 0;
+        padding: var(--size-xxs) 12px;
+        background-color: var(--color-primary-tint);
+        color: var(--color-primary-dark);
+        font: var(--font-label);
+        border-radius: var(--radius-full);
+
         &::before {
             flex-shrink: 0;
             display: inline-block;
@@ -1377,7 +1507,7 @@ a,
 .card__botton-content {
     display: flex;
     gap: 12px;
-  
+
 }
 
 @media (max-width: 600px) {
@@ -1590,6 +1720,7 @@ a,
     text-align: center;
     gap: var(--size-sm);
     padding: 6rem 0;
+
     & span {
         align-self: center;
     }
@@ -1881,3 +2012,45 @@ a,
         flex-direction: column;
     }
 }
+
+/* CURSOR DE CTA */
+
+
+.cta__block {
+    position: relative;
+    /* el círculo se coloca respecto a este bloque */
+    overflow: hidden;
+    /* lo que se salga del bloque no se ve */
+}
+
+
+/* > significa hijos directos de. Ejemplo, .cta__block > p serían los párrafos que están justo dentro del CTA.
+* significa cualquier elemento.
+:not() significa excepto. Dentro va lo que quieres excluir.*/
+
+.cta__block > *:not(.cta__glow) {
+    position: relative;
+    z-index: 1; /* Para la posición, que elemento va delante y cual detrás. */
+}
+
+.cta__glow {
+    position: absolute;
+    background: radial-gradient(circle, rgba(201, 67, 31, 0.25), transparent 70%);
+    /* Radial-gradient: pinta un color que va del terracota en el centro al transparente en los bordes. Eso es lo que lo hace parecer difuminado.*/
+    transform: translate(-50%, -50%); /* Sin esto, el cursor quedaría en la esquina superior izquierda del círculo y no se desplaza por el centro.*/
+    pointer-events: none; /* Con pointer-events: none le dices al navegador que este elemento no reaccione al ratón, pasa los clics a lo que haya detrás. El círculo se sigue viendo igual, pero a efectos del ratón es como si no existiera. */
+    border-radius: var(--radius-full);
+    height: 350px;
+    width: 350px;
+    z-index: 1;
+    top: 50%;
+    left: 50%; /* Con top y left hacemos que el cursor salga del medio y no de la esquina. */
+    opacity: 0; /* Con opacity 0 hacemos que el difuminado sea invisible por defecto y cuando quitamos el cursor sobre el CTA se queda invisible. */
+    transition: opacity 400ms; /* Para que no se haga de golpe el difuminado. */
+}
+
+.cta__block:hover .cta__glow {
+    opacity: 1; /* Para que cunado el ratón este encima del cta__block el cta__glow se vea si no lo dejariamos invisible siempre con el opacity  */
+}
+
+

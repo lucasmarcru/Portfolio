@@ -15,17 +15,32 @@
 
     <!-- Header -->
 
-    <header class="header">
+     <header class="header">
         <a href="index.html" class="header__logo">Lucas</a>
-            <nav>
+
+        <nav>
             <ul class="header__nav" id="menu">
-                <li><a href="index.html" class="menu-link">Inicio</a></li>
+                <li><a href="index.html" class="menu-link--active">Inicio</a></li>
                 <li><a href="sobremi.html" class="menu-link">Sobre mí</a></li>
                 <li><a href="proyectos.html" class="menu-link">Proyectos</a></li>
                 <li><a href="habilidades.html" class="menu-link">Habilidades</a></li>
             </ul>
-            <!-- PEC 5: este botón tendrá que abrir y cerrar el menú móvil con JavaScript. -->
-            <a href="#menu" class="header__burger" aria-label="Abrir menú"><i class="ri-menu-line"></i></a>
+
+            <button id="trigger-menu" class="header__burger" aria-label="Abrir menú"><i
+                    class="ri-menu-line"></i></button>
+
+            <div id="popup-menu">
+                <button class="close-popup" aria-label="Cerrar menú">
+                    <i id="close-menu" class="ri-close-line"></i>
+                </button>
+                <ul class="popup-menu__nav anim-appear">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="sobremi.html">Sobre mí</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="habilidades.html">Habilidades</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
         </nav>
         <a href="contacto.html" class="btn btn--dark">Contacto</a>
     </header>
@@ -52,7 +67,7 @@
                             <i class="ri-arrow-right-up-line"></i>
                         </a>
                     </div>
-                    <h2 class="heading-4">LinkedIn</h2>
+                    <h2 class="heading-h4">LinkedIn</h2>
                     <p class="font-p-sm">Perfil profesional y trayectoria</p>
                 </div>
 
@@ -65,7 +80,7 @@
                             <i class="ri-arrow-right-up-line"></i>
                         </a>
                     </div>
-                    <h2 class="heading-4">GitHub</h2>
+                    <h2 class="heading-h4">GitHub</h2>
                     <p class="font-p-sm">Repositorios y código</p>
                 </div>
 
@@ -78,7 +93,7 @@
                             <i class="ri-arrow-right-up-line"></i>
                         </a>
                     </div>
-                    <h2 class="heading-4">Instagram</h2>
+                    <h2 class="heading-h4">Instagram</h2>
                     <p class="font-p-sm">Seguir en Instagram</p>
                 </div>
             </div>
@@ -99,7 +114,7 @@
                             lucasmarcru12@gmail.com.
                         </p>
                     </div>
-                    <!-- PEC 5: conectar el envío; esta versión solo conserva validación HTML. -->
+
                     <form class="form" action="#" method="post">
                         <div class="form__columns">
                             <div class="form__field">
