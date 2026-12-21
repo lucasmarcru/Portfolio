@@ -593,6 +593,7 @@ a,
 /*  About me */
 
 .about__block {
+    flex-wrap: wrap;
     display: flex;
     margin: 0 auto;
     gap: var(--size-lg);
@@ -602,6 +603,7 @@ a,
     display: flex;
     flex-direction: column;
     align-items: start;
+    flex: 1 1 200px;
 }
 
 .about__eyebrow {
@@ -646,6 +648,7 @@ a,
 }
 
 .about__image {
+    flex: 1 1 200px;
     position: relative;
     width: 461.33px;
     height: 440px;
@@ -695,10 +698,12 @@ a,
     display: flex;
     flex-direction: column;
     gap: 2.5rem;
+    flex-wrap: wrap;
 }
 
 .projects__header {
     display: flex;
+   flex-wrap: wrap;
     align-items: end;
     justify-content: space-between;
     gap: var(--size-lg);
@@ -718,6 +723,7 @@ a,
     flex-direction: column;
     width: 796px;
     justify-content: end;
+    
 
     & h2 {
         padding: 4px 0 0;
