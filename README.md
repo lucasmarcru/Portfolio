@@ -103,3 +103,7 @@ flowchart TD
     Proyectos <--> Contacto
     Habilidades <--> Contacto
 ```
+## Uso de la AI en el proyecto.
+
+La AI se utilizado en este proyecto para preguntas como funciones olvidadas de ciertos elementos o para como realizar ciertas acciones en el proyecto. Las anotaciones en el proyecto indican dónde se ha utilizado.  
+

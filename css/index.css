@@ -240,7 +240,7 @@ a,
 
 
 .section {
-    padding: var(--size-xxl) var(--size-xl);
+    padding: var(--size-md) var(--size-md);
     background-color: var(--color-surface);
 }
 
@@ -374,7 +374,7 @@ a,
     justify-content: space-between;
     align-items: center;
     height: 5rem;
-    padding: 0 var(--size-xl);
+    padding: 0 var(--size-md);
     background-color: rgba(245, 243, 239, 0.85);
     backdrop-filter: blur(24px);
     /* Desenfoca lo que pasa por detrás */
@@ -479,20 +479,19 @@ a,
 /* Hero */
 
 .hero {
-    padding: var(--size-xxl) var(--size-xl) var(--size-xl) var(--size-xl);
+    padding: var(--size-md) var(--size-md);
     background-color: var(--color-surface);
 }
 
 .hero__block {
     display: flex;
-    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     gap: var(--size-lg);
 }
 
 .hero__content {
-    flex: 1 1 100px;
+     flex-wrap: wrap;
     max-width: 660px;
     display: flex;
     flex-direction: column;
@@ -603,7 +602,6 @@ a,
     display: flex;
     flex-direction: column;
     align-items: start;
-    flex-wrap: wrap;
 }
 
 .about__eyebrow {
@@ -624,6 +622,7 @@ a,
     display: flex;
     padding: var(--size-lg) 0 0 0;
     gap: var(--size-sm);
+    flex-wrap: wrap;
 }
 
 .about__card {
@@ -634,6 +633,7 @@ a,
     background-color: var(--color-white);
     border-radius: var(--radius-md);
     box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+    flex: 1 1 100px;
 }
 
 .about__card p {
@@ -870,11 +870,13 @@ a,
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+.skills__block {
 
 }
 
 .skills__grid {
-    padding: 2.5rem 0 0;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
     gap: var(--size-sm);
@@ -995,7 +997,7 @@ a,
     flex-direction: column;
     max-width: var(--size-canvas);
     margin: 0 auto;
-    padding: var(--size-xl);
+    padding: var(--size-md);
 }
 
 .footer__content {
@@ -1181,7 +1183,7 @@ a,
 
 .proceso {
     background-color: var(--color-bg);
-    padding: 3.5rem var(--size-xl) var(--size-xl);
+    padding: 3.5rem var(--size-md) var(--size-md);
 }
 
 .proceso__block {
@@ -1242,7 +1244,7 @@ a,
 
 
 .hero__projects {
-    padding: var(--size-xl);
+    padding: var(--size-md);
 }
 
 .hero__projects .projects__block {
@@ -1524,7 +1526,7 @@ a,
 /* Skills */
 
 .hero__skills {
-    padding: var(--size-xl);
+    padding: var(--size-m);
     margin-bottom: var(--size-xxl);
 }
 
@@ -1958,6 +1960,7 @@ a,
 
     .contact__cards {
         flex-wrap: wrap;
+      
     }
 
     .contact__card {
@@ -2014,7 +2017,6 @@ a,
 }
 
 /* CURSOR DE CTA */
-
 
 .cta__block {
     position: relative;
