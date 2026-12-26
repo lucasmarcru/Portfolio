@@ -590,6 +590,17 @@ a,
     color: var(--color-span-muted);
 }
 
+@media (max-width: 767px) {
+    .hero__block {
+        flex-direction: column;
+    }
+
+    .hero__image {
+        width: 100%;
+        max-width: 380px;
+    }
+}
+
 /*  About me */
 
 .about__block {
