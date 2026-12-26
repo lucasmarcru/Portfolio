@@ -756,6 +756,7 @@ a,
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+
 }
 
 .projects-card-top {
@@ -853,6 +854,8 @@ a,
 
 .projects__tools {
     display: flex;
+    flex-wrap: wrap;
+
     gap: var(--size-xs);
     padding: var(--size-sm) 0 0 0;
 
@@ -1316,6 +1319,7 @@ a,
 
 .projects__card-title {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: var(--size-sm);
@@ -1464,7 +1468,7 @@ a,
 
 @media (max-width: 900px) {
     .projects__cards {
-        flex-wrap: wrap;
+         grid-template-columns: 1fr;
     }
 
     .projects__card-right {
@@ -1550,6 +1554,7 @@ a,
         padding: var(--size-md);
     }
 }
+
 
 /* Skills */
 
