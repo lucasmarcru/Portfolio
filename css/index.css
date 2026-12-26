@@ -54,23 +54,23 @@
     /* Sombras */
     --shadow-xs: 0 1px 1px rgba(0, 0, 0, 0.05);
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
-    --shadow-warm: 0 10px 30px -10px rgba(50, 40, 30, 0.05);
+    --shadow-warm: 0 .625rem 1.875rem -.625rem rgba(50, 40, 30, 0.05);
     /* Sizes */
 
     --size-xxs: .25rem;
-    /* 4px  */
+    /* .25rem  */
     --size-xs: .5rem;
-    /* 8px  */
+    /* .5rem  */
     --size-sm: 1rem;
-    /* 16px */
+    /* 1.375rem */
     --size-md: 1.5rem;
-    /* 24px */
+    /* 2.25rem */
     --size-lg: 2rem;
-    /* 32px */
+    /* 2rem */
     --size-xl: 4rem;
-    /* 64px */
+    /* 6.25rem */
     --size-xxl: 6rem;
-    /* 96px */
+    /* 9.375rem */
 
     --size-block: 72rem;
     /* ancho del contenido */
@@ -79,18 +79,18 @@
 
     /* Radius */
     --radius-xs: .375rem;
-    /* 6px  */
+    /* .375rem  */
     --radius-sm: .5rem;
-    /* 8px  */
+    /* .5rem  */
     --radius-md: .75rem;
-    /* 12px */
+    /* .75rem */
     --radius-lg: 1rem;
-    /* 16px */
+    /* 1.375rem */
     --radius-xl: 1.25rem;
-    /* 20px */
+    /* 1.25rem */
     --radius-xxl: 1.5rem;
-    /* 24px */
-    --radius-full: 999px;
+    /* 2.25rem */
+    --radius-full: 62.5rem;;
 
     /* Fonts */
 
@@ -107,13 +107,13 @@
     --font-p-lg: 400 1.125rem / 1.55 "Inter", sans-serif;
 
     --font-link: 600 .875rem / 1.4 "Inter", sans-serif;
-    /* 14px, botones */
+    /* 1.25rem, botones */
     --font-link-nav: 500 .875rem / 1.4 "Inter", sans-serif;
-    /* 14px, menú */
+    /* 1.25rem, menú */
     --font-link-lg: 600 1rem / 1.6 "Inter", sans-serif;
-    /* 16px, footer */
+    /* 1.375rem, footer */
     --font-label: 600 .75rem / 1.3 "Inter", sans-serif;
-    /* 12px, tags en el footer */
+    /* .75rem, tags en el footer */
 }
 
 
@@ -247,8 +247,8 @@ a,
 }
 
 .btn svg {
-    width: 12px;
-    height: 12px;
+    width: .75rem;
+    height: .75rem;
 }
 
 .block {
@@ -283,7 +283,7 @@ a,
     background-color: var(--color-border);
     color: var(--color-text);
     border-radius: var(--radius-full);
-    padding: 6px 12px;
+    padding: .375rem .75rem;
     font-size: 1rem;
     font-weight: 600;
 }
@@ -295,13 +295,12 @@ a,
 h2.small {
     font: var(--font-p);
     letter-spacing: normal;
-    s
 }
 
 .eyebrow {
     background-color: var(--color-primary-tint);
     color: var(--color-primary-dark);
-    padding: var(--size-xxs) 12px;
+    padding: var(--size-xxs) .75rem;
     border-radius: var(--radius-full);
     display: inline-flex;
     align-items: center;
@@ -404,10 +403,10 @@ h2.small {
     height: 5rem;
     padding: 0 var(--size-md);
     background-color: var(--color-surface-glass);
-    backdrop-filter: blur(24px);
+    backdrop-filter: blur(2.25rem);
     /* Desenfoca lo que pasa por detrás */
     border-bottom: 1px solid var(--color-border);
-    box-shadow: 0 16px 36px -12px rgba(40, 32, 24, 0.08);
+    box-shadow: 0 1.375rem 3.375rem -.75rem rgba(40, 32, 24, 0.08);
 }
 
 .header__logo {
@@ -433,7 +432,7 @@ h2.small {
     gap: 0 var(--size-md);
     list-style: none;
 
-    @media (max-width: 756px) {
+    @media (max-width: 75.375rem) {
         display: none;
     }
 }
@@ -441,7 +440,7 @@ h2.small {
 .header__burger {
     display: none;
 
-    @media (max-width: 756px) {
+    @media (max-width: 75.375rem) {
         display: flex;
     }
 }
@@ -457,7 +456,7 @@ h2.small {
 
 #popup-menu {
     position: absolute;
-    top: calc(100% + 12px);
+    top: calc(100% + .75rem);
     /* PopUp debajo del header */
     right: var(--size-xl);
     width: 250px;
@@ -469,7 +468,7 @@ h2.small {
     padding: var(--size-lg);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-xl);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 .75rem 1.875rem rgba(0, 0, 0, 0.12);
     z-index: 20;
     /* Para que el PopUp se muestre por encima. */
 
@@ -486,7 +485,7 @@ h2.small {
     & a {
         display: flex;
         flex-direction: column;
-        padding: 10px 12px;
+        padding: .625rem .75rem;
         color: var(--color-text);
         border-radius: var(--radius-sm);
         transition: background-color 500ms;
@@ -520,7 +519,7 @@ h2.small {
 
 .hero__content {
     flex-wrap: wrap;
-    max-width: 660px;
+    max-width: 41.25rem;
     display: flex;
     flex-direction: column;
     justify-content: start;
@@ -588,7 +587,6 @@ h2.small {
     /* Para que la foto no salga por las zonas que hay recortadas */
     background-color: var(--color-picture-lucas);
     border-radius: var(--radius-full) var(--radius-full) var(--size-sm) var(--size-sm);
-    box-shadow:
     box-shadow: var(--shadow-xl);
 }
 
@@ -604,20 +602,20 @@ h2.small {
     left: var(--size-sm);
     right: var(--size-sm);
     bottom: var(--size-sm);
-    padding: 12px;
+    padding: .75rem;
     background-color: var(--color-white-glass);
-    backdrop-filter: blur(12px);
+    backdrop-filter: blur(.75rem);
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-sm);
 }
 
 .hero__small {
     font-weight: 600;
-    font-size: 12px;
+    font-size: .75rem;
     color: var(--color-span-muted);
 }
 
-@media (max-width: 767px) {
+@media (max-width: 47.9375rem) {
     .hero__block {
         flex-direction: column;
     }
@@ -641,7 +639,7 @@ h2.small {
     display: flex;
     flex-direction: column;
     align-items: start;
-    flex: 1 1 200px;
+    flex: 1 1 12.5rem;
 }
 
 .about__eyebrow {
@@ -654,7 +652,7 @@ h2.small {
 }
 
 .about__p {
-    padding: 20px 0 0 0;
+    padding: 1.25rem 0 0 0;
     font: var(--font-p);
 }
 
@@ -673,7 +671,7 @@ h2.small {
     background-color: var(--color-white);
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-xs);
-    flex: 1 1 100px;
+    flex: 1 1 6.25rem;
 }
 
 .about__card p {
@@ -686,10 +684,10 @@ h2.small {
 }
 
 .about__image {
-    flex: 1 1 200px;
+    flex: 1 1 12.5rem;
     position: relative;
-    width: 461.33px;
-    height: 440px;
+    width: 461.3.1875rem;
+    height: 42.5rem;
     overflow: hidden;
     /* Para que la foto no salga por las zonas que hay recortadas */
     background-color: var(--color-border);
@@ -711,10 +709,10 @@ h2.small {
     bottom: var(--size-md);
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: .75rem;
     padding: var(--size-sm);
     background-color: var(--color-white-glass-soft);
-    backdrop-filter: blur(12px);
+    backdrop-filter: blur(.75rem);
     /* La mitad que en figma */
     border-radius: var(--radius-md);
 
@@ -761,7 +759,7 @@ h2.small {
 
 
     & h2 {
-        padding: 4px 0 0;
+        padding: .25rem 0 0;
     }
 }
 
@@ -780,7 +778,7 @@ h2.small {
     flex: 1 1 18rem;
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 .25rem .375rem -1px rgba(0, 0, 0, 0.1), 0 2px .25rem -2px rgba(0, 0, 0, 0.1);
 
 }
 
@@ -857,15 +855,15 @@ h2.small {
     background-color: var(--color-primary);
     border-radius: var(--radius-full);
     color: var(--color-white);
-    height: 48px;
-    width: 48px;
+    height: 3rem;
+    width: 3rem;
 
 }
 
 .project__picture {
     display: block;
     width: 100%;
-    height: 220px;
+    height: 21.25rem;
     overflow: hidden;
     border-radius: var(--radius-md);
 }
@@ -950,8 +948,8 @@ h2.small {
     justify-content: center;
     flex-shrink: 0;
     /* Para evitar que se encoja un elemento cuando falta espacio */
-    width: 40px;
-    height: 40px;
+    width: 2.5rem;
+    height: 2.5rem;
     font-size: 1.25rem;
     background-color: var(--color-white);
     border-radius: var(--radius-sm);
@@ -977,7 +975,7 @@ h2.small {
     display: inline-flex;
     align-items: center;
     gap: var(--size-xs);
-    padding: 6px var(--size-sm);
+    padding: .375rem var(--size-sm);
     background-color: var(--color-white);
     border-radius: var(--radius-full);
     font: 500 .75rem / 1.3 "Inter", sans-serif;
@@ -987,8 +985,8 @@ h2.small {
     &::before {
         flex-shrink: 0;
         content: "";
-        width: 10px;
-        height: 10px;
+        width: .625rem;
+        height: .625rem;
         border-radius: var(--radius-full);
         background-color: var(--color-success);
     }
@@ -1002,7 +1000,7 @@ h2.small {
     gap: var(--size-sm);
     padding: var(--size-xl);
     background: linear-gradient(24deg, var(--color-border) 65%, var(--color-primary-tint) 100%);
-    box-shadow: 0px 20px 25px -5px rgba(0, 0, 0, 0.10);
+    box-shadow: 0px 1.25rem 2.3125rem -.3125rem rgba(0, 0, 0, 0.10);
     border-radius: var(--radius-xxl);
 }
 
@@ -1021,12 +1019,12 @@ h2.small {
 .font-link-lg {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: .75rem;
     padding: var(--size-sm) var(--size-lg);
     border-radius: var(--radius-full);
     background-color: var(--color-primary);
     color: var(--color-white);
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 .625rem 1.3125rem -.1875rem rgba(0, 0, 0, 0.1), 0 .25rem .375rem -.25rem rgba(0, 0, 0, 0.1);
 }
 
 /* Footer */
@@ -1114,8 +1112,8 @@ h2.small {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 36px;
-    height: 36px;
+    width: 3.375rem;
+    height: 3.375rem;
     background-color: var(--color-white);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-full);
@@ -1129,15 +1127,15 @@ h2.small {
     color: var(--color-span-muted);
 }
 
-@media (max-width: 900px) {
+@media (max-width: 56.25rem) {
     .footer__content {
         flex-direction: column;
-        gap: 32px;
+        gap: 2rem;
     }
 
     .footer__right {
         flex-direction: column;
-        gap: 16px;
+        gap: 1.375rem;
     }
 }
 
@@ -1153,7 +1151,7 @@ h2.small {
 .hero__card {
     flex: 1 1 10rem;
     min-width: 0;
-    min-height: 198px;
+    min-height: 19.5rem;
     padding: 1rem;
     border-radius: var(--radius-lg);
     background-color: var(--color-picture-lucas);
@@ -1209,7 +1207,7 @@ h2.small {
     display: flex;
     flex-direction: column;
     width: 100%;
-    max-width: 420px;
+    max-width: 41.25rem;
     gap: var(--size-md);
 }
 
@@ -1271,7 +1269,7 @@ h2.small {
     gap: var(--size-sm);
 }
 
-@media (max-width: 600px) {
+@media (max-width: 37.5rem) {
     .proceso__cards {
         grid-template-columns: 1fr;
     }
@@ -1327,7 +1325,7 @@ h2.small {
 .projects__top .hero__eyebrow {
     align-self: center;
     background-color: var(--color-bg);
-    padding: var(--size-xxs) 12px;
+    padding: var(--size-xxs) .75rem;
 }
 
 .projects__cards {
@@ -1362,7 +1360,7 @@ h2.small {
         align-items: center;
         gap: var(--size-xs);
         margin-bottom: 0;
-        padding: var(--size-xxs) 12px;
+        padding: var(--size-xxs) .75rem;
         background-color: var(--color-primary-tint);
         color: var(--color-primary-dark);
         font: var(--font-label);
@@ -1387,7 +1385,7 @@ h2.small {
     flex-direction: column;
     justify-content: space-between;
     min-width: 0;
-    min-height: 495px;
+    min-height: 49.3125rem;
     padding: var(--size-md);
     border-radius: var(--radius-xl);
     box-sizing: border-box;
@@ -1436,7 +1434,7 @@ h2.small {
 .projects__picture img {
     display: block;
     width: 100%;
-    height: 220px;
+    height: 21.25rem;
     object-fit: cover;
 }
 
@@ -1452,7 +1450,7 @@ h2.small {
     min-width: 0;
     flex: 3 1 0;
     box-sizing: border-box;
-    min-height: 633px;
+    min-height: 63.1875rem;
     justify-content: space-between;
 }
 
@@ -1468,8 +1466,8 @@ h2.small {
     align-items: center;
     justify-content: center;
     background-color: var(--color-primary-light-glass);
-    width: 32px;
-    height: 32px;
+    width: 2rem;
+    height: 2rem;
 }
 
 .projects__card-right-content {
@@ -1498,18 +1496,18 @@ h2.small {
     box-sizing: border-box;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 56.25rem) {
     .projects__cards {
         grid-template-columns: 1fr;
     }
 
     .projects__card-right {
         flex: 1 1 100%;
-        min-height: 350px;
+        min-height: 21.875rem;
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 37.5rem) {
     .projects__cards {
         grid-template-columns: 1fr;
     }
@@ -1531,7 +1529,7 @@ h2.small {
 .projects__bottom {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: 2.5rem;
 }
 
 .projects__bottom-top {
@@ -1567,16 +1565,16 @@ h2.small {
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
     gap: var(--size-sm);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 .25rem .75rem rgba(0, 0, 0, 0.04);
 }
 
 .card__botton-content {
     display: flex;
-    gap: 12px;
+    gap: .75rem;
 
 }
 
-@media (max-width: 600px) {
+@media (max-width: 37.5rem) {
     .projects__cards-bottom {
         flex-direction: column;
     }
@@ -1591,7 +1589,7 @@ h2.small {
 /* Skills */
 
 .hero__skills {
-    padding: var(--size-m);
+    padding: var(--size-sm);
     margin-bottom: var(--size-xxl);
 }
 
@@ -1617,7 +1615,7 @@ h2.small {
 
 .skills__top .hero__eyebrow {
     align-self: center;
-    padding: var(--size-xxs) 12px;
+    padding: var(--size-xxs) .75rem;
     background-color: var(--color-bg);
     color: var(--color-text);
 }
@@ -1634,7 +1632,7 @@ h2.small {
     flex-direction: column;
     justify-content: space-between;
     gap: var(--size-lg);
-    padding: 28px;
+    padding: 2.5rem;
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
     box-shadow: var(--shadow-sm);
@@ -1658,8 +1656,8 @@ h2.small {
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    width: 48px;
-    height: 48px;
+    width: 3rem;
+    height: 3rem;
     font-size: var(--size-md);
     background-color: var(--color-white);
     border-radius: var(--radius-md);
@@ -1676,7 +1674,7 @@ h2.small {
 .skills__card-text {
     display: flex;
     flex-direction: column;
-    gap: 3px;
+    gap: .1875rem;
 }
 
 .skills__card-top .eyebrow,
@@ -1684,8 +1682,8 @@ h2.small {
     align-self: center;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    padding: var(--size-xxs) 12px;
+    gap: .375rem;
+    padding: var(--size-xxs) .75rem;
     border-radius: var(--radius-full);
     font: var(--font-label);
 }
@@ -1695,8 +1693,8 @@ h2.small {
     color: var(--color-primary-text);
 
     &::before {
-        width: 6px;
-        height: 6px;
+        width: .375rem;
+        height: .375rem;
     }
 }
 
@@ -1707,8 +1705,8 @@ h2.small {
     &::before {
         content: "";
         flex-shrink: 0;
-        width: 6px;
-        height: 6px;
+        width: .375rem;
+        height: .375rem;
         border-radius: var(--radius-full);
         background-color: var(--color-text);
     }
@@ -1751,8 +1749,8 @@ h2.small {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 56px;
-    height: 56px;
+    width: 5.375rem;
+    height: 5.375rem;
     font-size: 1.75rem;
     background-color: var(--color-white);
     border-radius: var(--radius-lg);
@@ -1815,7 +1813,7 @@ h2.small {
     flex-direction: column;
     justify-content: space-between;
     min-width: 0;
-    height: 224px;
+    height: 22.25rem;
     padding: 2.5rem;
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
@@ -1833,8 +1831,8 @@ h2.small {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 48px;
-    height: 48px;
+    width: 3rem;
+    height: 3rem;
     background-color: var(--color-white);
     border-radius: var(--radius-full);
     box-shadow: var(--shadow-sm);
@@ -1846,8 +1844,8 @@ h2.small {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 36px;
-    height: 36px;
+    width: 3.375rem;
+    height: 3.375rem;
     color: var(--color-text);
     transition: color 0.3s ease;
 }
@@ -1858,7 +1856,7 @@ h2.small {
 
 .contact__card h2 {
     font: var(--font-h4);
-    margin-bottom: 5px;
+    margin-bottom: .3125rem;
 }
 
 .contact__card p {
@@ -1957,13 +1955,13 @@ h2.small {
 
 .form__field input,
 .form__field select {
-    height: 52px;
+    height: 3.25rem;
     padding: 0 var(--size-md);
     border-radius: var(--radius-full);
 }
 
 .form__field textarea {
-    height: 120px;
+    height: 11.25rem;
     padding: var(--size-sm) var(--size-md);
     border-radius: var(--radius-xl);
     resize: vertical;
@@ -2008,7 +2006,7 @@ h2.small {
     justify-content: center;
     gap: var(--size-xs);
     width: 100%;
-    min-height: 52px;
+    min-height: 3.25rem;
     padding: 0 var(--size-lg);
     border: none;
     border-radius: var(--radius-full);
@@ -2023,7 +2021,7 @@ h2.small {
     opacity: 0.8;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 56.25rem) {
 
     .contact__cards {
         flex-wrap: wrap;
@@ -2042,7 +2040,7 @@ h2.small {
     .contact__map {
         flex: none;
         width: 100%;
-        height: 350px;
+        height: 21.875rem;
     }
 
     .contact__form {
@@ -2050,7 +2048,7 @@ h2.small {
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 37.5rem) {
 
     .hero__section {
         padding: var(--size-xl) var(--size-sm);
@@ -2067,7 +2065,7 @@ h2.small {
     .contact__card {
         flex: auto;
         width: 100%;
-        height: 190px;
+        height: 11.875rem;
     }
 
     .contact__map {
@@ -2117,8 +2115,8 @@ h2.small {
     pointer-events: none;
     /* Con pointer-events: none le dices al navegador que este elemento no reaccione al ratón, pasa los clics a lo que haya detrás. El círculo se sigue viendo igual, pero a efectos del ratón es como si no existiera. */
     border-radius: var(--radius-full);
-    height: 350px;
-    width: 350px;
+    height: 21.875rem;
+    width: 21.875rem;
     z-index: 1;
     top: 50%;
     left: 50%;
