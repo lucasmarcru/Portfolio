@@ -96,13 +96,13 @@
     --font-p-lg: 400 1.125rem / 1.55 "Inter", sans-serif;
 
     --font-link: 600 .875rem / 1.4 "Inter", sans-serif;
-    /* 1.25rem, botones */
+    /* botones */
     --font-link-nav: 500 .875rem / 1.4 "Inter", sans-serif;
-    /* 1.25rem, menú */
+    /* menú */
     --font-link-lg: 600 1rem / 1.6 "Inter", sans-serif;
-    /* 1.375rem, footer */
+    /* footer */
     --font-label: 600 .75rem / 1.3 "Inter", sans-serif;
-    /* .75rem, tags en el footer */
+    /* tags en el footer */
 }
 
 
