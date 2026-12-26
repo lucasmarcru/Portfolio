@@ -274,6 +274,10 @@ a,
     color: var(--color-span-muted);
 }
 
+h2.small {
+    font: var(--font-p);
+}
+
 .eyebrow {
     background-color: #FFDBD2;
     color: #891E00;
@@ -897,12 +901,14 @@ a,
 
 .skills__grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
     gap: var(--size-sm);
 }
 
 .skills__item {
     display: flex;
+    display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: var(--size-sm);
     background-color: var(--color-border);
@@ -1148,6 +1154,7 @@ a,
 }
 
 .about__bottom {
+    padding-top: var(--size-lg);
     padding-bottom: var(--size-xl);
     display: flex;
     flex-direction: column;
@@ -1243,6 +1250,12 @@ a,
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: var(--size-sm);
+}
+
+@media (max-width: 600px) {
+    .proceso__cards {
+        grid-template-columns: 1fr;
+    }
 }
 
 .proceso__card {
@@ -1876,6 +1889,7 @@ a,
 .contact__heading p {
     font: var(--font-p);
     color: var(--color-text-soft);
+    overflow-wrap: anywhere;
 }
 
 .form {
@@ -1948,18 +1962,19 @@ a,
     outline: 1px solid var(--color-primary);
 }
 
-
 .form__field--acceptance {
     display: flex;
+    flex-direction: row;
     align-items: center;
     gap: var(--size-xs);
     padding-top: var(--size-sm);
 }
 
 .form__field--acceptance input {
-    flex: 0 0 20px;
-    width: 20px;
-    height: 20px;
+    width: auto;
+    height: auto;
+    flex-shrink: 0;
+    padding: 0;
     accent-color: var(--color-primary);
 }
 
@@ -2046,6 +2061,10 @@ a,
 
     .form__columns {
         flex-direction: column;
+    }
+    .form__field input,
+    .form__field select {
+        padding: 0 var(--size-sm);
     }
 }
 
