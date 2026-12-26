@@ -721,7 +721,6 @@ a,
 .header__left {
     display: flex;
     flex-direction: column;
-    width: 796px;
     justify-content: end;
     
 
@@ -1091,6 +1090,18 @@ a,
     color: var(--color-span-muted);
 }
 
+@media (max-width: 767px) {
+.footer__content {
+    flex-direction: column;
+    gap: 32px;       
+}
+
+.footer__right {
+    flex-direction: column;
+    gap: 16px;
+}
+}
+
 /* Sobre mi */
 
 .hero__cards {
@@ -1453,7 +1464,7 @@ a,
 
 @media (max-width: 600px) {
     .projects__cards {
-        flex-direction: column;
+         grid-template-columns: 1fr;
     }
 
     .projects__card-left,
