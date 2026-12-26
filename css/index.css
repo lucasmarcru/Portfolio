@@ -276,6 +276,7 @@ a,
 
 h2.small {
     font: var(--font-p);
+    letter-spacing: normal;s
 }
 
 .eyebrow {
