@@ -1961,6 +1961,9 @@ h2.small {
 .form__field select {
     color: var(--color-text-soft);
 }
+.form__field select {
+    border-right: 1rem solid transparent;
+}
 
 .form__field input:focus,
 .form__field select:focus,
