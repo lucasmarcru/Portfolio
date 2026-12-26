@@ -429,7 +429,7 @@ h2.small {
 .header__burger {
     display: none;
 
-    @media (max-width: 75.375rem) {
+    @media (max-width: 47.25rem) {
         display: flex;
     }
 }
@@ -1802,7 +1802,7 @@ h2.small {
     flex-direction: column;
     justify-content: space-between;
     min-width: 0;
-    height: 145rem;
+    height: 14rem;
     padding: 2.5rem;
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
@@ -1950,7 +1950,7 @@ h2.small {
 }
 
 .form__field textarea {
-    height: 7.55rem;
+    height: 7.5rem;
     padding: var(--size-sm) var(--size-md);
     border-radius: var(--radius-xl);
     resize: vertical;
