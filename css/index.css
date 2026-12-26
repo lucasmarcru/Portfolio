@@ -55,22 +55,17 @@
     --shadow-xs: 0 1px 1px rgba(0, 0, 0, 0.05);
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
     --shadow-warm: 0 .625rem 1.875rem -.625rem rgba(50, 40, 30, 0.05);
+    --shadow-lg: 0 .625rem .9375rem -.1875rem rgba(0, 0, 0, 0.1), 0 .25rem .375rem -.25rem rgba(0, 0, 0, 0.1);
+    --shadow-xl: 0 1.25rem 1.5625rem -.3125rem rgba(0, 0, 0, 0.1), 0 .5rem .625rem -.375rem rgba(0, 0, 0, 0.1);
     /* Sizes */
 
     --size-xxs: .25rem;
-    /* .25rem  */
     --size-xs: .5rem;
-    /* .5rem  */
     --size-sm: 1rem;
-    /* 1.375rem */
     --size-md: 1.5rem;
-    /* 2.25rem */
     --size-lg: 2rem;
-    /* 2rem */
     --size-xl: 4rem;
-    /* 6.25rem */
     --size-xxl: 6rem;
-    /* 9.375rem */
 
     --size-block: 72rem;
     /* ancho del contenido */
@@ -79,18 +74,12 @@
 
     /* Radius */
     --radius-xs: .375rem;
-    /* .375rem  */
     --radius-sm: .5rem;
-    /* .5rem  */
     --radius-md: .75rem;
-    /* .75rem */
     --radius-lg: 1rem;
-    /* 1.375rem */
     --radius-xl: 1.25rem;
-    /* 1.25rem */
     --radius-xxl: 1.5rem;
-    /* 2.25rem */
-    --radius-full: 62.5rem;;
+    --radius-full: 62.5rem;
 
     /* Fonts */
 
@@ -403,10 +392,10 @@ h2.small {
     height: 5rem;
     padding: 0 var(--size-md);
     background-color: var(--color-surface-glass);
-    backdrop-filter: blur(2.25rem);
+    backdrop-filter: blur(1.5rem);
     /* Desenfoca lo que pasa por detrás */
     border-bottom: 1px solid var(--color-border);
-    box-shadow: 0 1.375rem 3.375rem -.75rem rgba(40, 32, 24, 0.08);
+    box-shadow: 0 1rem 2.25rem -.75rem rgba(40, 32, 24, 0.08);
 }
 
 .header__logo {
@@ -432,7 +421,7 @@ h2.small {
     gap: 0 var(--size-md);
     list-style: none;
 
-    @media (max-width: 75.375rem) {
+    @media (max-width: 47.25rem) {
         display: none;
     }
 }
@@ -686,8 +675,8 @@ h2.small {
 .about__image {
     flex: 1 1 12.5rem;
     position: relative;
-    width: 461.3.1875rem;
-    height: 42.5rem;
+    width: 28.833rem;
+    height: 27.5rem;
     overflow: hidden;
     /* Para que la foto no salga por las zonas que hay recortadas */
     background-color: var(--color-border);
@@ -863,7 +852,7 @@ h2.small {
 .project__picture {
     display: block;
     width: 100%;
-    height: 21.25rem;
+    height: 13.75rem;
     overflow: hidden;
     border-radius: var(--radius-md);
 }
@@ -1000,7 +989,7 @@ h2.small {
     gap: var(--size-sm);
     padding: var(--size-xl);
     background: linear-gradient(24deg, var(--color-border) 65%, var(--color-primary-tint) 100%);
-    box-shadow: 0px 1.25rem 2.3125rem -.3125rem rgba(0, 0, 0, 0.10);
+    box-shadow: 0px 1.25rem 1.5625rem -.3125rem rgba(0, 0, 0, 0.10);
     border-radius: var(--radius-xxl);
 }
 
@@ -1024,7 +1013,7 @@ h2.small {
     border-radius: var(--radius-full);
     background-color: var(--color-primary);
     color: var(--color-white);
-    box-shadow: 0 .625rem 1.3125rem -.1875rem rgba(0, 0, 0, 0.1), 0 .25rem .375rem -.25rem rgba(0, 0, 0, 0.1);
+    box-shadow: 0 .625rem .9375rem -.1875rem rgba(0, 0, 0, 0.1), 0 .25rem .375rem -.25rem rgba(0, 0, 0, 0.1);
 }
 
 /* Footer */
@@ -1112,8 +1101,8 @@ h2.small {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 3.375rem;
-    height: 3.375rem;
+    width: 2.25rem;
+    height: 2.25rem;
     background-color: var(--color-white);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-full);
@@ -1135,7 +1124,7 @@ h2.small {
 
     .footer__right {
         flex-direction: column;
-        gap: 1.375rem;
+        gap: 1rem;
     }
 }
 
@@ -1151,7 +1140,7 @@ h2.small {
 .hero__card {
     flex: 1 1 10rem;
     min-width: 0;
-    min-height: 19.5rem;
+    min-height: 12.375rem;
     padding: 1rem;
     border-radius: var(--radius-lg);
     background-color: var(--color-picture-lucas);
@@ -1207,7 +1196,7 @@ h2.small {
     display: flex;
     flex-direction: column;
     width: 100%;
-    max-width: 41.25rem;
+    max-width: 26.25rem;
     gap: var(--size-md);
 }
 
@@ -1385,7 +1374,7 @@ h2.small {
     flex-direction: column;
     justify-content: space-between;
     min-width: 0;
-    min-height: 49.3125rem;
+    min-height: 30.9375rem;
     padding: var(--size-md);
     border-radius: var(--radius-xl);
     box-sizing: border-box;
@@ -1434,7 +1423,7 @@ h2.small {
 .projects__picture img {
     display: block;
     width: 100%;
-    height: 21.25rem;
+    height: 13.75rem;
     object-fit: cover;
 }
 
@@ -1450,7 +1439,7 @@ h2.small {
     min-width: 0;
     flex: 3 1 0;
     box-sizing: border-box;
-    min-height: 63.1875rem;
+    min-height: 39.5625rem;
     justify-content: space-between;
 }
 
@@ -1632,7 +1621,7 @@ h2.small {
     flex-direction: column;
     justify-content: space-between;
     gap: var(--size-lg);
-    padding: 2.5rem;
+    padding: 1.75rem;
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
     box-shadow: var(--shadow-sm);
@@ -1749,8 +1738,8 @@ h2.small {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 5.375rem;
-    height: 5.375rem;
+    width: 3.5rem;
+    height: 3.5rem;
     font-size: 1.75rem;
     background-color: var(--color-white);
     border-radius: var(--radius-lg);
@@ -1813,7 +1802,7 @@ h2.small {
     flex-direction: column;
     justify-content: space-between;
     min-width: 0;
-    height: 22.25rem;
+    height: 145rem;
     padding: 2.5rem;
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
@@ -1844,8 +1833,8 @@ h2.small {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 3.375rem;
-    height: 3.375rem;
+    width: 2.25rem;
+    height: 2.25rem;
     color: var(--color-text);
     transition: color 0.3s ease;
 }
@@ -1961,7 +1950,7 @@ h2.small {
 }
 
 .form__field textarea {
-    height: 11.25rem;
+    height: 7.55rem;
     padding: var(--size-sm) var(--size-md);
     border-radius: var(--radius-xl);
     resize: vertical;
