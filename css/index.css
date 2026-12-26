@@ -36,7 +36,25 @@
     /*Verde, Un indicador de "disponible"*/
     --color-success-secondary: #047857;
     /*Verde, Un indicador de "disponible"*/
+    --color-primary-light: #FFF5F3;
+    /* Texto claro sobre la tarjeta oscura de proyectos */
+    --color-map: #ECEAE5;
+    /* Fondo del mapa de contacto */
 
+    /* Colores con transparencia */
+    --color-surface-glass: rgba(245, 243, 239, 0.85);
+    /* Fondo del header (efecto cristal) */
+    --color-white-glass: rgba(255, 255, 255, 0.9);
+    --color-white-glass-soft: rgba(255, 255, 255, 0.8);
+    --color-primary-light-glass: rgba(255, 245, 243, 0.2);
+    /* Fondo del icono + */
+    --color-primary-glow: rgba(201, 67, 31, 0.25);
+    /* Brillo terracota del CTA */
+
+    /* Sombras */
+    --shadow-xs: 0 1px 1px rgba(0, 0, 0, 0.05);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-warm: 0 10px 30px -10px rgba(50, 40, 30, 0.05);
     /* Sizes */
 
     --size-xxs: .25rem;
@@ -276,12 +294,13 @@ a,
 
 h2.small {
     font: var(--font-p);
-    letter-spacing: normal;s
+    letter-spacing: normal;
+    s
 }
 
 .eyebrow {
-    background-color: #FFDBD2;
-    color: #891E00;
+    background-color: var(--color-primary-tint);
+    color: var(--color-primary-dark);
     padding: var(--size-xxs) 12px;
     border-radius: var(--radius-full);
     display: inline-flex;
@@ -317,7 +336,8 @@ h2.small {
 
     cursor: pointer;
 
-    transition: transform 1s ease, opacity 1s ease; /* Para que cuando haga el transition lo haga despacio. Con ease empieza despacio y luego va mas rápido. */
+    transition: transform 1s ease, opacity 1s ease;
+    /* Para que cuando haga el transition lo haga despacio. Con ease empieza despacio y luego va mas rápido. */
 }
 
 .welcome-screen__content {
@@ -350,9 +370,12 @@ h2.small {
 }
 
 .welcome-screen__decoration {
-    position: absolute; /* La colocamos donde quiera. */
-    right: 5%; /* separa un 5% del borde derecho de la pantalla de bienvenida. */
-    bottom: -15%; /* Para empujarla hacia abajo. */
+    position: absolute;
+    /* La colocamos donde quiera. */
+    right: 5%;
+    /* separa un 5% del borde derecho de la pantalla de bienvenida. */
+    bottom: -15%;
+    /* Para empujarla hacia abajo. */
     font-size: 35rem;
     font-weight: 700;
     color: var(--color-primary-tint);
@@ -380,7 +403,7 @@ h2.small {
     align-items: center;
     height: 5rem;
     padding: 0 var(--size-md);
-    background-color: rgba(245, 243, 239, 0.85);
+    background-color: var(--color-surface-glass);
     backdrop-filter: blur(24px);
     /* Desenfoca lo que pasa por detrás */
     border-bottom: 1px solid var(--color-border);
@@ -496,7 +519,7 @@ h2.small {
 }
 
 .hero__content {
-     flex-wrap: wrap;
+    flex-wrap: wrap;
     max-width: 660px;
     display: flex;
     flex-direction: column;
@@ -566,8 +589,7 @@ h2.small {
     background-color: var(--color-picture-lucas);
     border-radius: var(--radius-full) var(--radius-full) var(--size-sm) var(--size-sm);
     box-shadow:
-        0 20px 25px -5px rgba(0, 0, 0, 0.1),
-        0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow-xl);
 }
 
 .hero__picture img {
@@ -583,10 +605,10 @@ h2.small {
     right: var(--size-sm);
     bottom: var(--size-sm);
     padding: 12px;
-    background-color: rgba(255, 255, 255, 0.9);
+    background-color: var(--color-white-glass);
     backdrop-filter: blur(12px);
     border-radius: var(--radius-md);
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-sm);
 }
 
 .hero__small {
@@ -650,7 +672,7 @@ h2.small {
     padding: var(--size-sm);
     background-color: var(--color-white);
     border-radius: var(--radius-md);
-    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-xs);
     flex: 1 1 100px;
 }
 
@@ -672,9 +694,7 @@ h2.small {
     /* Para que la foto no salga por las zonas que hay recortadas */
     background-color: var(--color-border);
     border-radius: var(--size-xl);
-    box-shadow:
-        0 10px 15px -3px rgba(0, 0, 0, 0.1),
-        0 4px 6px -4px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow-lg);
 }
 
 .about__picture img {
@@ -693,7 +713,7 @@ h2.small {
     align-items: center;
     gap: 12px;
     padding: var(--size-sm);
-    background-color: rgba(255, 255, 255, 0.8);
+    background-color: var(--color-white-glass-soft);
     backdrop-filter: blur(12px);
     /* La mitad que en figma */
     border-radius: var(--radius-md);
@@ -719,7 +739,7 @@ h2.small {
 
 .projects__header {
     display: flex;
-   flex-wrap: wrap;
+    flex-wrap: wrap;
     align-items: end;
     justify-content: space-between;
     gap: var(--size-lg);
@@ -738,7 +758,7 @@ h2.small {
     display: flex;
     flex-direction: column;
     justify-content: end;
-    
+
 
     & h2 {
         padding: 4px 0 0;
@@ -814,7 +834,7 @@ h2.small {
 
 .projects__card-right-content p {
     text-align: left;
-    color: #FFF5F3;
+    color: var(--color-primary-light);
 }
 
 .projects__card-right .btn {
@@ -896,9 +916,7 @@ h2.small {
     align-items: center;
 }
 
-.skills__block {
-
-}
+.skills__block {}
 
 .skills__grid {
     display: grid;
@@ -964,7 +982,7 @@ h2.small {
     border-radius: var(--radius-full);
     font: 500 .75rem / 1.3 "Inter", sans-serif;
     color: var(--color-text);
-    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-xs);
 
     &::before {
         flex-shrink: 0;
@@ -983,7 +1001,7 @@ h2.small {
     text-align: center;
     gap: var(--size-sm);
     padding: var(--size-xl);
-    background: linear-gradient(24deg, rgba(228, 226, 222, 1) 65%, rgba(255, 219, 210, 1) 100%);
+    background: linear-gradient(24deg, var(--color-border) 65%, var(--color-primary-tint) 100%);
     box-shadow: 0px 20px 25px -5px rgba(0, 0, 0, 0.10);
     border-radius: var(--radius-xxl);
 }
@@ -1112,15 +1130,15 @@ h2.small {
 }
 
 @media (max-width: 900px) {
-.footer__content {
-    flex-direction: column;
-    gap: 32px;       
-}
+    .footer__content {
+        flex-direction: column;
+        gap: 32px;
+    }
 
-.footer__right {
-    flex-direction: column;
-    gap: 16px;
-}
+    .footer__right {
+        flex-direction: column;
+        gap: 16px;
+    }
 }
 
 /* Sobre mi */
@@ -1217,7 +1235,7 @@ h2.small {
     padding: var(--size-sm);
     background-color: var(--color-picture-lucas);
     border-radius: var(--radius-lg);
-    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-xs);
 }
 
 .proceso {
@@ -1449,7 +1467,7 @@ h2.small {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: rgba(255, 245, 243, 0.2);
+    background-color: var(--color-primary-light-glass);
     width: 32px;
     height: 32px;
 }
@@ -1468,7 +1486,7 @@ h2.small {
     }
 
     & p {
-        color: #FFF5F3;
+        color: var(--color-primary-light);
     }
 }
 
@@ -1482,7 +1500,7 @@ h2.small {
 
 @media (max-width: 900px) {
     .projects__cards {
-         grid-template-columns: 1fr;
+        grid-template-columns: 1fr;
     }
 
     .projects__card-right {
@@ -1493,7 +1511,7 @@ h2.small {
 
 @media (max-width: 600px) {
     .projects__cards {
-         grid-template-columns: 1fr;
+        grid-template-columns: 1fr;
     }
 
     .projects__card-left,
@@ -1619,7 +1637,7 @@ h2.small {
     padding: 28px;
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-sm);
 
     & p {
         color: var(--color-text-muted);
@@ -1645,7 +1663,7 @@ h2.small {
     font-size: var(--size-md);
     background-color: var(--color-white);
     border-radius: var(--radius-md);
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-sm);
 }
 
 .skills__card-top {
@@ -1738,7 +1756,7 @@ h2.small {
     font-size: 1.75rem;
     background-color: var(--color-white);
     border-radius: var(--radius-lg);
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-sm);
 }
 
 .skills__tool-name {
@@ -1801,7 +1819,7 @@ h2.small {
     padding: 2.5rem;
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
-    box-shadow: 0 10px 30px -10px rgba(50, 40, 30, 0.05);
+    box-shadow: var(--shadow-warm);
 }
 
 .contact__card-top {
@@ -1819,7 +1837,7 @@ h2.small {
     height: 48px;
     background-color: var(--color-white);
     border-radius: var(--radius-full);
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-sm);
     color: var(--color-text);
     font-size: 1.25rem;
 }
@@ -1856,7 +1874,7 @@ h2.small {
     padding: var(--size-sm);
     background-color: var(--color-border);
     border-radius: var(--radius-xl);
-    box-shadow: 0 10px 30px -10px rgba(50, 40, 30, 0.05);
+    box-shadow: var(--shadow-warm);
 }
 
 .contact__map {
@@ -1864,7 +1882,7 @@ h2.small {
     height: 650px;
     border: none;
     border-radius: var(--radius-lg);
-    background-color: #ECEAE5;
+    background-color: var(--color-map);
 }
 
 .contact__form {
@@ -1934,7 +1952,7 @@ h2.small {
     background-color: var(--color-white);
     color: var(--color-text);
     font: var(--font-p-sm);
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-sm);
 }
 
 .form__field input,
@@ -2009,7 +2027,7 @@ h2.small {
 
     .contact__cards {
         flex-wrap: wrap;
-      
+
     }
 
     .contact__card {
@@ -2063,6 +2081,7 @@ h2.small {
     .form__columns {
         flex-direction: column;
     }
+
     .form__field input,
     .form__field select {
         padding: 0 var(--size-sm);
@@ -2083,29 +2102,34 @@ h2.small {
 * significa cualquier elemento.
 :not() significa excepto. Dentro va lo que quieres excluir.*/
 
-.cta__block > *:not(.cta__glow) {
+.cta__block>*:not(.cta__glow) {
     position: relative;
-    z-index: 1; /* Para la posición, que elemento va delante y cual detrás. */
+    z-index: 1;
+    /* Para la posición, que elemento va delante y cual detrás. */
 }
 
 .cta__glow {
     position: absolute;
-    background: radial-gradient(circle, rgba(201, 67, 31, 0.25), transparent 70%);
+    background: radial-gradient(circle, var(--color-primary-glow), transparent 70%);
     /* Radial-gradient: pinta un color que va del terracota en el centro al transparente en los bordes. Eso es lo que lo hace parecer difuminado.*/
-    transform: translate(-50%, -50%); /* Sin esto, el cursor quedaría en la esquina superior izquierda del círculo y no se desplaza por el centro.*/
-    pointer-events: none; /* Con pointer-events: none le dices al navegador que este elemento no reaccione al ratón, pasa los clics a lo que haya detrás. El círculo se sigue viendo igual, pero a efectos del ratón es como si no existiera. */
+    transform: translate(-50%, -50%);
+    /* Sin esto, el cursor quedaría en la esquina superior izquierda del círculo y no se desplaza por el centro.*/
+    pointer-events: none;
+    /* Con pointer-events: none le dices al navegador que este elemento no reaccione al ratón, pasa los clics a lo que haya detrás. El círculo se sigue viendo igual, pero a efectos del ratón es como si no existiera. */
     border-radius: var(--radius-full);
     height: 350px;
     width: 350px;
     z-index: 1;
     top: 50%;
-    left: 50%; /* Con top y left hacemos que el cursor salga del medio y no de la esquina. */
-    opacity: 0; /* Con opacity 0 hacemos que el difuminado sea invisible por defecto y cuando quitamos el cursor sobre el CTA se queda invisible. */
-    transition: opacity 400ms; /* Para que no se haga de golpe el difuminado. */
+    left: 50%;
+    /* Con top y left hacemos que el cursor salga del medio y no de la esquina. */
+    opacity: 0;
+    /* Con opacity 0 hacemos que el difuminado sea invisible por defecto y cuando quitamos el cursor sobre el CTA se queda invisible. */
+    transition: opacity 400ms;
+    /* Para que no se haga de golpe el difuminado. */
 }
 
 .cta__block:hover .cta__glow {
-    opacity: 1; /* Para que cunado el ratón este encima del cta__block el cta__glow se vea si no lo dejariamos invisible siempre con el opacity  */
+    opacity: 1;
+    /* Para que cunado el ratón este encima del cta__block el cta__glow se vea si no lo dejariamos invisible siempre con el opacity  */
 }
-
-
