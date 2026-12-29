@@ -18,31 +18,25 @@ if (TRIGGER_MENU && POPUP_MENU && CLOSE_MENU) /* Traemelos */ {
 // Welcome screen
 
 const WELCOME_SCREEN = document.getElementById('welcome-screen')
+const WELCOME_ENTER = document.getElementById('welcome-enter')
 
-if (WELCOME_SCREEN) {
-    /* 
-        sessionStorage es una libreta que viene con el navegador y sirve para recordar cosas que has visto apuntandolas. Con getItem cogemos lo que hay apuntado en la libreta 
-        por ejemplo, welcomeseen. Una vez lo coja de la libreta y lo quita.
-        Apuntar (setItem): cuando haces clic en la bienvenida, la web apunta "este usuario ya la ha visto".
-        Mirar (getItem): cada vez que cargas Inicio, la web mira la libreta. Si pone "ya la ha visto", no te la enseña.
+if (WELCOME_SCREEN && WELCOME_ENTER) {
+    /*
+        sessionStorage es una libreta que viene con el navegador y sirve para recordar cosas.
+        Mirar (getItem): cada vez que cargas Inicio, la web mira la libreta. Si pone "ya la ha visto", quita la bienvenida.
+        Apuntar (setItem): cuando haces clic en el botón, la web apunta "este usuario ya la ha visto".
     */
     if (sessionStorage.getItem('welcomeSeen')) {
         WELCOME_SCREEN.remove()
-    /*
-        Mira en la libreta si está apuntado "ya ha visto la bienvenida".
-        Si lo está, quita la pantalla de bienvenida para que no salga.
-    */
     }
 
-    WELCOME_SCREEN.addEventListener('click', () => {
+    /* Handler: lo que pasa cuando el usuario hace clic en el botón. Oculta la bienvenida con la animación y lo apunta en la libreta. */
+    const handleWelcomeClick = () => {
         WELCOME_SCREEN.classList.add('hide')
         sessionStorage.setItem('welcomeSeen', 'true')
-    })
-    /* 
-        Cuando el usuario haga clic en la pantalla de bienvenida:
-        ocúltala con la animación,
-        y apunta en la libreta: "ya ha visto la bienvenida = sí".
-    */
+    }
+
+    WELCOME_ENTER.addEventListener('click', handleWelcomeClick)
 }
 
 

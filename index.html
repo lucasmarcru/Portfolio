@@ -5,6 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
+    <!-- Para que el navegador se conecte antes a los sitios de las fuentes y los iconos, y carguen más rápido.-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
     <link rel="stylesheet" href="css/index.css">
     <script defer src="js/index.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
@@ -31,12 +36,12 @@
     <section class="welcome-screen" id="welcome-screen">
         <div class="welcome-screen__content">
             <span class="eyebrow">PORTFOLIO · 2026</span>
-            <h1>¡Bienvenido!</h1>
+            <span class="welcome-screen__title">¡Bienvenido!</span>
             <p>Un espacio donde el diseño y la creatividad se encuentran.</p>
-            <span class="welcome-screen__enter">
+            <button type="button" class="welcome-screen__enter" id="welcome-enter" title="Entrar al portfolio">
                 Haz clic para descubrir mi portfolio
                 <i class="ri-arrow-right-line"></i>
-            </span>
+            </button>
         </div>
 
         <span class="welcome-screen__decoration">L</span>
@@ -45,33 +50,33 @@
     <!-- Header -->
 
     <header class="header">
-        <a href="index.html" class="header__logo">Lucas</a>
+        <a href="index.html" class="header__logo" title="Ir a Inicio">Lucas</a>
 
         <nav>
             <ul class="header__nav" id="menu">
-                <li><a href="index.html" class="menu-link--active">Inicio</a></li>
-                <li><a href="sobremi.html" class="menu-link">Sobre mí</a></li>
-                <li><a href="proyectos.html" class="menu-link">Proyectos</a></li>
-                <li><a href="habilidades.html" class="menu-link">Habilidades</a></li>
+                <li><a href="index.html" title="Ir a Inicio" class="menu-link--active">Inicio</a></li>
+                <li><a href="sobremi.html" title="Ir a Sobre mí" class="menu-link">Sobre mí</a></li>
+                <li><a href="proyectos.html" title="Ir a Proyectos" class="menu-link">Proyectos</a></li>
+                <li><a href="habilidades.html" title="Ir a Habilidades" class="menu-link">Habilidades</a></li>
             </ul>
 
-            <button id="trigger-menu" class="header__burger" aria-label="Abrir menú"><i
+            <button id="trigger-menu" class="header__burger" title="Abrir menú" aria-label="Abrir menú"><i
                     class="ri-menu-line"></i></button>
 
             <div id="popup-menu">
-                <button id="close-menu" class="close-popup" aria-label="Cerrar menú">
+                <button id="close-menu" class="close-popup" title="Cerrar menú" aria-label="Cerrar menú">
                     <i class="ri-close-line"></i>
                 </button>
                 <ul class="popup-menu__nav anim-appear">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="sobremi.html">Sobre mí</a></li>
-                    <li><a href="proyectos.html">Proyectos</a></li>
-                    <li><a href="habilidades.html">Habilidades</a></li>
-                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="index.html" title="Ir a Inicio">Inicio</a></li>
+                    <li><a href="sobremi.html" title="Ir a Sobre mí">Sobre mí</a></li>
+                    <li><a href="proyectos.html" title="Ir a Proyectos">Proyectos</a></li>
+                    <li><a href="habilidades.html" title="Ir a Habilidades">Habilidades</a></li>
+                    <li><a href="contacto.html" title="Ir a Contacto">Contacto</a></li>
                 </ul>
             </div>
         </nav>
-        <a href="contacto.html" class="btn btn--dark">Contacto</a>
+        <a href="contacto.html" title="Ir a Contacto" class="btn btn--dark">Contacto</a>
     </header>
 
     <!-- Hero -->
@@ -84,8 +89,8 @@
                     <h1 class="hero__title">Diseño webs que se sienten bien</h1>
                     <p class="font-p-lg">Creo webs claras y cuidadas para pequeñas y medianas empresas.</p>
                     <div class="hero__buttons">
-                        <a href="proyectos.html" class="btn btn--dark">Ver proyectos</a>
-                        <a href="sobremi.html" class="btn btn--light">Sobre mí
+                        <a href="proyectos.html" title="Ver proyectos" class="btn btn--dark">Ver proyectos</a>
+                        <a href="sobremi.html" title="Ir a Sobre mí" class="btn btn--light">Sobre mí
                             <i class="ri-arrow-right-line"></i>
                         </a>
                     </div>
@@ -170,7 +175,7 @@
                         <picture class="home__projects-image">
                             <source srcset="media/servicesport.avif" type="image/avif">
                             <source srcset="media/servicesport.webp" type="image/webp">
-                            <img src="media/servicesport.jpg" alt="ServiceSport">
+                            <img src="media/servicesport.jpg" alt="ServiceSport" loading="lazy">
                         </picture>
                         <div class="projects-card-bottom">
                             <h3>ServiceSport, rediseño
@@ -192,7 +197,7 @@
                         <picture class="home__projects-image">
                             <source srcset="media/car.avif" type="image/avif">
                             <source srcset="media/car.webp" type="image/webp">
-                            <img src="media/car.jpg" alt="Foto de marca de vehículos">
+                            <img src="media/car.jpg" alt="Foto de marca de vehículos" loading="lazy">
                         </picture>
                         <div class="projects-card-bottom">
                             <h3>Web de marca de coches</h3>
@@ -215,7 +220,7 @@
                                 construir una presencia digital desde cero,
                                 estaré encantado de colaborar.</p>
                         </div>
-                        <a href="mailto:lucasmarcru12@gmail.com" class="btn btn--dark-email">Iniciar conversación<i
+                        <a href="mailto:lucasmarcru12@gmail.com" title="Enviar un correo" class="btn btn--dark-email">Iniciar conversación<i
                                 class="ri-arrow-right-line"></i></a>
                     </div>
                 </div>
@@ -294,9 +299,9 @@
                 <p>Actualmente disponible para proyectos freelance, colaboraciones de
                     diseño de producto y consultoría estratégica de interfaces.</p>
                 <div class="cta__buttons">
-                    <a href="mailto:lucasmarcru12@gmail.com" class="font-link-lg"><i
+                    <a href="mailto:lucasmarcru12@gmail.com" title="Enviar un correo" class="font-link-lg"><i
                             class="ri-mail-line"></i>lucasmarcru12@gmail.com</a>
-                    <a href="proyectos.html" class="btn btn--light">Ver proyectos<i class="ri-arrow-right-line"></i></a>
+                    <a href="proyectos.html" title="Ver proyectos" class="btn btn--light">Ver proyectos<i class="ri-arrow-right-line"></i></a>
                 </div>
             </div>
         </section>
@@ -309,7 +314,7 @@
         <div class="footer__block">
             <div class="footer__content">
                 <div class="footer__left">
-                    <a href="index.html" class="header__logo">Lucas</a>
+                    <a href="index.html" class="header__logo" title="Ir a Inicio">Lucas</a>
                     <p class="small">Diseñando experiencias digitales memorables con
                         enfoque editorial, solidez arquitectónica y calidez
                         orgánica.</p>
@@ -319,17 +324,17 @@
                     <div class="footer__right-left">
                         <span>NAVEGACIÓN</span>
                         <ul>
-                            <li><a href="index.html">Inicio</a></li>
-                            <li><a href="sobremi.html">Sobre mí</a></li>
-                            <li><a href="proyectos.html">Proyectos</a></li>
-                            <li><a href="habilidades.html">Habilidades</a></li>
-                            <li><a href="contacto.html">Contacto</a></li>
+                            <li><a href="index.html" title="Ir a Inicio">Inicio</a></li>
+                            <li><a href="sobremi.html" title="Ir a Sobre mí">Sobre mí</a></li>
+                            <li><a href="proyectos.html" title="Ir a Proyectos">Proyectos</a></li>
+                            <li><a href="habilidades.html" title="Ir a Habilidades">Habilidades</a></li>
+                            <li><a href="contacto.html" title="Ir a Contacto">Contacto</a></li>
                         </ul>
                     </div>
 
                     <div class="footer__right-center">
                         <span>CONTACTO DIRECTO</span>
-                        <a href="mailto:lucasmarcru12@gmail.com">lucasmarcru12@gmail.com</a>
+                        <a href="mailto:lucasmarcru12@gmail.com" title="Enviar un correo">lucasmarcru12@gmail.com</a>
                         <p class="small">Disponible para proyectos selectos y
                             colaboraciones de diseño de producto.</p>
                     </div>
@@ -339,12 +344,12 @@
                         <ul class="footer__media">
                             <li><a class="footer__icon" target="_blank" rel="noopener noreferrer"
                                     href="https://www.linkedin.com/in/lucas-mart%C3%ADnez-cruzans-26a271257/"
-                                    aria-label="LinkedIn"><i class="ri-linkedin-box-line"></i></a></li>
+                                    aria-label="LinkedIn" title="Ver mi LinkedIn"><i class="ri-linkedin-box-line"></i></a></li>
                             <li><a class="footer__icon" target="_blank" rel="noopener noreferrer"
-                                    href="https://www.instagram.com/lucasmarcru/" aria-label="Instagram"><i
+                                    href="https://www.instagram.com/lucasmarcru/" aria-label="Instagram" title="Ver mi Instagram"><i
                                         class="ri-instagram-line"></i></a></li>
                             <li><a class="footer__icon" target="_blank" rel="noopener noreferrer"
-                                    href="https://github.com/lucasmarcru/Portfolio" aria-label="GitHub"><i
+                                    href="https://github.com/lucasmarcru/Portfolio" aria-label="GitHub" title="Ver mi GitHub"><i
                                         class="ri-github-fill"></i></a></li>
                         </ul>
                     </div>

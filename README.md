@@ -33,7 +33,7 @@ flowchart TD
 ### 2. Pantalla de bienvenida
 
 - **Página:** Inicio.
-- **Cómo funciona:** al cargar la página aparece una pantalla de bienvenida que cubre toda la web. Al hacer clic en ella (evento `click`), el JavaScript le añade la clase `hide`. Esa clase la desplaza hacia arriba y la desvanece con una transición de CSS, dejando ver la página.
+- **Cómo funciona:** al cargar la página aparece una pantalla de bienvenida que cubre toda la web. Al hacer clic en el botón (evento `click`), el JavaScript le añade la clase `hide`. Esa clase la desplaza hacia arriba y la desvanece con una transición de CSS, dejando ver la página.
 - **Solo la primera vez:** al hacer clic, se guarda en `sessionStorage` que el usuario ya la ha visto. Si vuelve a Inicio desde otra página, el JavaScript lo comprueba y quita la pantalla directamente con `remove()`, para no repetirla en cada visita. Al cerrar la pestaña, `sessionStorage` se borra y la bienvenida vuelve a aparecer.
 
 ```mermaid
@@ -60,7 +60,7 @@ flowchart TD
 ## Bloques pendientes de la PEC 4
 
 - **Menú desplegable para móvil:** en la PEC 4 estaba maquetado, pero no se abría. Completado en esta PEC (interacción 1).
-- **Formulario de contacto:** sin cambios. Mantiene la validación de HTML de la PEC 4 y no envía mensajes. El envío real queda para el proyecto final.
+- **Formulario de contacto:** completado en el proyecto final. Los mensajes se envían a mi correo con Formspree.
 
 ## Organización
 

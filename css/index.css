@@ -34,7 +34,7 @@
     /*Blanco de tarjetas y texto sobre primary*/
     --color-success: #059669;
     /*Verde, Un indicador de "disponible"*/
-    --color-success-secondary: #047857;
+    --color-success-secondary: #046C4E;
     /*Verde, Un indicador de "disponible"*/
     --color-primary-light: #FFF5F3;
     /* Texto claro sobre la tarjeta oscura de proyectos */
@@ -312,7 +312,7 @@ h2.small {
 .welcome-screen {
     position: fixed;
     inset: 0;
-    z-index: 1000;
+    z-index: 50;
     /* Que se ponga por delante de todo. */
 
     display: flex;
@@ -321,8 +321,6 @@ h2.small {
 
     background-color: var(--color-surface);
     color: var(--color-text);
-
-    cursor: pointer;
 
     transition: transform 1s ease, opacity 1s ease;
     /* Para que cuando haga el transition lo haga despacio. Con ease empieza despacio y luego va mas rápido. */
@@ -339,7 +337,7 @@ h2.small {
     z-index: 2;
 }
 
-.welcome-screen__content h1 {
+.welcome-screen__title {
     font: var(--font-h1);
 }
 
@@ -353,7 +351,7 @@ h2.small {
     gap: var(--size-xs);
 
     padding-top: var(--size-lg);
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     font: var(--font-link-lg);
 }
 
@@ -632,7 +630,7 @@ h2.small {
 }
 
 .about__eyebrow {
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     font-weight: 600;
 }
 
@@ -738,7 +736,7 @@ h2.small {
 }
 
 .projects__eyebrow {
-    color: var(--color-primary);
+    color: var(--color-primary-text);
 }
 
 .header__left {
@@ -893,7 +891,7 @@ h2.small {
 /* Skills */
 
 .skills__eyebrow {
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     font: var(--font-label);
 }
 
@@ -902,8 +900,6 @@ h2.small {
     flex-direction: column;
     align-items: center;
 }
-
-.skills__block {}
 
 .skills__grid {
     display: grid;
@@ -1075,7 +1071,7 @@ h2.small {
     gap: var(--size-xxs);
 
     & a {
-        color: var(--color-primary);
+        color: var(--color-primary-text);
         font: var(--font-link-lg);
     }
 
@@ -1201,7 +1197,7 @@ h2.small {
 }
 
 .span__image-left {
-    color: var(--color-primary);
+    color: var(--color-primary-text);
 }
 
 .span__image-right {
@@ -1243,7 +1239,7 @@ h2.small {
 }
 
 .proceso__eyebrow {
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     font: var(--font-label);
     text-transform: uppercase;
 }
@@ -1275,7 +1271,7 @@ h2.small {
 }
 
 .proceso__step {
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     font: var(--font-label);
     text-transform: uppercase;
 }
