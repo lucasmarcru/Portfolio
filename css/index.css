@@ -946,6 +946,7 @@ h2.small {
 .skills__tag {
     background-color: var(--color-white);
     color: var(--color-primary);
+    font: var(--font-label);
     padding: var(--size-xs) var(--size-xxs);
     border-radius: var(--radius-full);
 

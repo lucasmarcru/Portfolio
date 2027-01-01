@@ -102,11 +102,11 @@
                 </div>
                 <div class="hero__image">
                     <picture class="hero__picture">
-                        <source media="(max-width: 767px)" srcset="media/lucas-movil.avif" type="image/avif">
+                        <source media="(max-width: 767px)" srcset="media/lucas-movil.avif" type="image/avif"> <!-- Usamos esto para quitarle peso y que no descargue mas de lo necesario en movil.-->
                         <source media="(max-width: 767px)" srcset="media/lucas-movil.webp" type="image/webp">
                         <source srcset="media/lucas.avif" type="image/avif">
                         <source srcset="media/lucas.webp" type="image/webp">
-                        <img src="media/lucas.jpg" alt="Foto Lucas" fetchpriority="high">
+                        <img src="media/lucas.jpg" alt="Foto Lucas" fetchpriority="high"> <!-- Con el atributo fetchpriority y high busca está imagen antes que las demás -->
                     </picture>
                     <div class="image__content">
                         <span class="hero__small">LUCAS · DISEÑADOR WEB</span>
